@@ -160,7 +160,7 @@ nav.top.onlight{color:#171717}
     <a href="#project" data-go="project" data-navlink="project">Project</a>
     <a href="#process" data-go="process" data-navlink="process">Process</a>
     <a href="#contact" data-go="contact" data-navlink="contact">Contact</a>
-    <a href="https://www.instagram.com/jium_d/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram</a>
     <a href="#contact" data-go="contact" style="border:1px solid currentColor;padding:9px 18px;font-family:Pretendard,sans-serif;font-size:14px;letter-spacing:normal">견적 문의</a>
   </div>
   <div class="mob-nav" style="font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.14em;text-transform:uppercase">
@@ -287,7 +287,7 @@ nav.top.onlight{color:#171717}
   <section class="pad wrap" style="padding-top:170px;padding-bottom:120px">
     <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">PROJECT</div>
     <h2 style="margin:14px 0 0;font-weight:600;font-size:clamp(30px,3.6vw,54px)">지음이 지은 공간</h2>
-    <p style="margin:18px 0 0;font-size:17px;line-height:1.9;color:#3d3d3b">사진을 누르면 인스타그램이 새 탭으로 열립니다.</p>
+    <p style="margin:18px 0 0;font-size:17px;line-height:1.9;color:#3d3d3b">현장 이름을 누르면 인스타그램 @jiumspace 게시물이 새 탭으로 열립니다.</p>
     <div id="projectList" style="margin-top:66px;border-top:1px solid #171717"></div>
   </section>
 </div>
@@ -362,7 +362,7 @@ nav.top.onlight{color:#171717}
       <div>jium_d@naver.com</div>
     </div>
     <div style="display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-family:'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:15px;color:#f2f2f1">
-      <a href="https://www.instagram.com/jium_d/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram</a>
       <a href="https://www.workboxmg.com" target="_blank" rel="noopener">Workbox</a>
       <a href="https://vietokcorp.com" target="_blank" rel="noopener">Vietok</a>
     </div>
@@ -391,18 +391,28 @@ nav.top.onlight{color:#171717}
    PROJECTS : 프로젝트 목록과 가로 스크롤 카드 (사진은 가로 4:3 권장)
    ========================================================= */
 const HERO = [
-  { name:'마곡 오피스',  file:'hero-office.jpg',  fileM:'hero-office-m.jpg',  accent:'glow' },
-  { name:'등촌 사무실',  file:'hero-office2.jpg', fileM:'hero-office2-m.jpg', accent:'green' },
-  { name:'화곡 카페',    file:'hero-shop.jpg',    fileM:'hero-shop-m.jpg',    accent:'wood' },
-  { name:'가양 아파트',  file:'hero-home.jpg',    fileM:'hero-home-m.jpg',    accent:'woodgreen' }
+  { name:'CS쉐어링 홍대점',  file:'hero-1.jpg', accent:'green' },
+  { name:'방이편백',         file:'hero-2.jpg', accent:'wood' },
+  { name:'오솔식물카페',     file:'hero-3.jpg', accent:'green' },
+  { name:'낙조연남',         file:'hero-4.jpg', accent:'glow' }
 ];
 
+/* url: 현장별 인스타그램 게시물 주소. 아직 게시 전이면 '' 로 두면 계정 첫 화면으로 연결됩니다.
+   cat: 오피스 / 상업 / 주거 */
+const IG = 'https://www.instagram.com/jiumspace/';
 const PROJECTS = [
-  { name:'마곡 오피스',    meta:'사무실 · 62평', year:'2026', file:'work-01.jpg' },
-  { name:'화곡 카페',      meta:'상업 · 24평',   year:'2026', file:'work-02.jpg' },
-  { name:'등촌 사무실',    meta:'사무실 · 40평', year:'2025', file:'work-03.jpg' },
-  { name:'가양 아파트',    meta:'주거 · 32평',   year:'2025', file:'work-04.jpg' },
-  { name:'마곡 워크박스',  meta:'공유오피스',    year:'2024', file:'work-05.jpg' }
+  { name:'워크박스 마곡점',   meta:'강서구 마곡 · 공유오피스 · 150평',     cat:'오피스', file:'work-03.jpg', url:'' },
+  { name:'CS쉐어링 홍대점',   meta:'마포구 홍대역 · 사무실 · 150평',        cat:'오피스', file:'work-01.jpg', url:'' },
+  { name:'CS쉐어링 본사',     meta:'강서구 마곡 · 사무실 · 40평',           cat:'오피스', file:'work-02.jpg', url:'' },
+  { name:'워크박스 운서점',   meta:'영종도 운서동 · 공유오피스 · 130평',    cat:'오피스', file:'work-04.jpg', url:'https://www.instagram.com/p/DhCA2b1pQc1/' },
+  { name:'일산심리상담센터',  meta:'고양시 일산구 마두동 · 상담센터 · 25평', cat:'오피스', file:'work-08.jpg', url:'' },
+  { name:'방이편백',          meta:'서초구 서초동 · 요식업 · 60평',         cat:'상업',   file:'work-10.jpg', url:'https://www.instagram.com/p/DhCsa5cEXOs/' },
+  { name:'낙조연남',          meta:'마포구 연남동 · 상업공간 · 24평',       cat:'상업',   file:'work-07.jpg', url:'' },
+  { name:'오솔식물카페',      meta:'강서구 발산동 · 카페 · 30평',           cat:'상업',   file:'work-11.jpg', url:'' },
+  { name:'저스트라운지바',    meta:'강북구 수유동 · 라운지바 · 42평',       cat:'상업',   file:'work-12.jpg', url:'' },
+  { name:'견살롱',            meta:'마포구 이대앞 · 애견미용 · 10평',       cat:'상업',   file:'work-05.jpg', url:'' },
+  { name:'캐슬앤파밀리에',    meta:'김포 고촌 · 아파트 · 34평형',           cat:'주거',   file:'work-06.jpg', url:'' },
+  { name:'이편한세상',        meta:'양천구 신정동 · 아파트 · 34평형',       cat:'주거',   file:'work-09.jpg', url:'' }
 ];
 
 const STEPS = [
@@ -464,7 +474,7 @@ const rail = document.getElementById('rail');
 const list = document.getElementById('projectList');
 PROJECTS.forEach((p, n) => {
   const card = document.createElement('a');
-  card.href = 'https://www.instagram.com/jium_d/'; card.target = '_blank'; card.rel = 'noopener';
+  card.href = p.url || IG; card.target = '_blank'; card.rel = 'noopener';
   card.style.cssText = 'flex:0 0 clamp(280px,30vw,420px);display:block';
   card.innerHTML =
     '<div class="mono" style="position:relative;aspect-ratio:4/3;border:1px solid #171717;overflow:hidden">' +
@@ -473,20 +483,20 @@ PROJECTS.forEach((p, n) => {
     '</div>' +
     '<div style="display:flex;align-items:baseline;justify-content:space-between;margin-top:15px">' +
       '<span style="font-size:19px;font-weight:500">' + p.name + '</span>' +
-      '<span style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;color:#5d5d5b">' + p.year + '</span>' +
+      '<span style="font-size:13px;color:#5d5d5b">' + p.cat + '</span>' +
     '</div>' +
     '<div style="margin-top:5px;font-size:15px;color:#5d5d5b">' + p.meta + '</div>';
   rail.appendChild(card);
 
   const row = document.createElement('a');
-  row.href = 'https://www.instagram.com/jium_d/'; row.target = '_blank'; row.rel = 'noopener';
+  row.href = p.url || IG; row.target = '_blank'; row.rel = 'noopener';
   row.className = 'prow';
   row.style.cssText = 'display:grid;grid-template-columns:64px 1fr 200px 90px;align-items:center;gap:20px;padding:32px 4px;border-bottom:1px solid #cfcfcc';
   row.innerHTML =
     '<span style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;color:#5d5d5b">' + String(n + 1).padStart(2, '0') + '</span>' +
     '<span style="font-size:clamp(22px,2.6vw,38px);font-weight:500">' + p.name + '</span>' +
     '<span style="font-size:16px;color:#5d5d5b">' + p.meta + '</span>' +
-    '<span class="pyear" style="font-family:\'IBM Plex Mono\',monospace;font-size:14px;color:#5d5d5b;text-align:right">' + p.year + '</span>';
+    '<span class="pyear" style="font-size:15px;color:#5d5d5b;text-align:right">' + p.cat + '</span>';
   list.appendChild(row);
 });
 
@@ -544,7 +554,7 @@ document.getElementById('sendBtn').addEventListener('click', () => {
 {"@context":"https://schema.org","@type":"LocalBusiness","name":"지음공간","alternateName":["JIUMSPACE","지음인테리어디자인"],
 "url":"https://www.jiumspace.com/","telephone":"+82-2-2088-0195","email":"jium_d@naver.com","foundingDate":"2015",
 "address":{"@type":"PostalAddress","streetAddress":"마곡중앙1로 10 한일노벨리아타워 801호","addressLocality":"강서구","addressRegion":"서울","addressCountry":"KR"},
-"sameAs":["https://www.instagram.com/jium_d/"]}
+"sameAs":["https://www.instagram.com/jiumspace/"]}
 </script>
 </body>
 </html>
