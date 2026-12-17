@@ -62,11 +62,14 @@ img{display:block;width:100%;height:100%;object-fit:cover}
    기본은 꺼져 있습니다. 켜려면 본문 아래쪽 <!-- 인트로 --> 블록의 주석을 해제하세요 */
 @keyframes introVeil{0%,62%{opacity:1}90%,100%{opacity:0;visibility:hidden}}
 @keyframes introMark{
-  0%{font-size:50vw;left:50%;top:50%;transform:translate(-50%,-50%)}
-  22%{font-size:50vw;left:50%;top:50%;transform:translate(-50%,-50%)}
-  42%{font-size:28.7vw;left:50%;top:50%;transform:translate(-50%,-50%)}
-  62%{font-size:28.7vw;left:50%;top:50%;transform:translate(-50%,-50%)}
-  100%{font-size:33px;left:34px;top:26px;transform:translate(0,-50%)}}
+  0%{font-size:50vw;left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.02em}
+  22%{font-size:50vw;left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.02em}
+  42%{font-size:var(--intro-mid);left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.06em}
+  62%{font-size:var(--intro-mid);left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.06em}
+  100%{font-size:var(--intro-end);left:var(--intro-x);top:var(--intro-y);transform:translate(0,-50%);letter-spacing:.26em}}
+:root{--intro-mid:15vw;--intro-end:22px;--intro-x:40px;--intro-y:33px}
+@media (max-width:900px){:root{--intro-mid:11vw;--intro-end:18px;--intro-x:22px;--intro-y:28px}}
+@media (prefers-reduced-motion:reduce){.intro{display:none}}
 @keyframes introJ{0%{opacity:1}22%{opacity:1}42%{opacity:.9}100%{opacity:.9}}
 @keyframes introRest{0%,18%{opacity:0;max-width:0}42%{opacity:.9;max-width:92vw}62%{opacity:.9;max-width:92vw}100%{opacity:1;max-width:92vw}}
 
@@ -142,14 +145,13 @@ nav.top.onlight{color:#171717}
   </filter>
 </defs></svg>
 
-<!-- 인트로 — 켜려면 아래 주석을 해제하세요
-<div style="position:fixed;inset:0;z-index:200;background:#141414;pointer-events:none;animation:introVeil 4.1s cubic-bezier(.6,0,.25,1) forwards">
+<!-- 인트로: J → JIUMSPACE → 왼쪽 위 로고 자리로 -->
+<div class="intro" aria-hidden="true" style="position:fixed;inset:0;z-index:200;background:#141414;pointer-events:none;animation:introVeil 4.1s cubic-bezier(.6,0,.25,1) forwards">
   <div style="position:absolute;display:flex;align-items:baseline;white-space:nowrap;font-family:'Barlow Condensed',sans-serif;font-weight:500;line-height:.82;letter-spacing:.02em;color:#f7f7f6;animation:introMark 4.1s cubic-bezier(.6,0,.25,1) forwards">
     <span style="animation:introJ 4.1s cubic-bezier(.6,0,.25,1) forwards">J</span>
-    <span style="overflow:hidden;animation:introRest 4.1s cubic-bezier(.6,0,.25,1) forwards">IUM</span>
+    <span style="overflow:hidden;animation:introRest 4.1s cubic-bezier(.6,0,.25,1) forwards">IUMSPACE</span>
   </div>
 </div>
--->
 
 <nav class="top" id="nav">
   <a href="#home" data-go="home" style="display:flex;align-items:baseline;gap:10px">
