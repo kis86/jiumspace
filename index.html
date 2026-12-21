@@ -165,7 +165,7 @@ nav.top.onlight{color:#171717}
     <a href="#project" data-go="project" data-navlink="project">Project</a>
     <a href="#process" data-go="process" data-navlink="process">Process</a>
     <a href="#contact" data-go="contact" data-navlink="contact">Contact</a>
-    <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram @jiumspace</a>
     <a href="#contact" data-go="contact" style="border:1px solid currentColor;padding:9px 18px;font-family:Pretendard,sans-serif;font-size:14px;letter-spacing:normal">견적 문의</a>
   </div>
   <div class="mob-nav" style="font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.14em;text-transform:uppercase">
@@ -216,7 +216,7 @@ nav.top.onlight{color:#171717}
       <div class="row4" style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #171717">
         <div style="padding:24px 18px 0 0;border-right:1px solid #d3cdc3">
           <div style="font-family:'Barlow Condensed',sans-serif;font-size:46px;line-height:1">183</div>
-          <div style="margin-top:8px;font-size:15px;color:#5d5d5b">시공 실적 (2026.08 기준)</div>
+          <div style="margin-top:8px;font-size:15px;color:#5d5d5b">누적 시공 실적</div>
         </div>
         <div style="padding:24px 18px 0;border-right:1px solid #d3cdc3">
           <div style="font-family:'Barlow Condensed',sans-serif;font-size:46px;line-height:1">2015</div>
@@ -350,8 +350,9 @@ nav.top.onlight{color:#171717}
           <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">평수</span><input id="f-size" placeholder="30평" style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717"></label>
         </div>
         <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">문의 내용</span><textarea id="f-msg" rows="5" placeholder="현재 상태와 원하시는 분위기를 적어주세요." style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717;resize:vertical"></textarea></label>
-        <button id="sendBtn" style="width:100%;padding:17px;border:1px solid #171717;background:#171717;color:#f2f2f1;cursor:pointer;font-size:17px;font-weight:500">메일로 문의 보내기</button>
-        <div style="font-size:14px;color:#5d5d5b;line-height:1.7">버튼을 누르면 사용 중인 메일 프로그램이 열립니다.</div>
+        <button id="sendBtn" style="width:100%;padding:17px;border:1px solid #171717;background:#171717;color:#f2f2f1;cursor:pointer;font-size:17px;font-weight:500">문의 보내기</button>
+        <a href="https://ig.me/m/jiumspace" target="_blank" rel="noopener" style="display:block;margin-top:10px;width:100%;padding:16px;border:1px solid #171717;text-align:center;font-size:17px;font-weight:500">인스타그램 DM으로 문의하기</a>
+        <p style="margin:10px 0 0;font-size:13px;color:#5d5d5b">휴대폰에서는 문자로, PC에서는 메일로 접수됩니다.</p>
       </div>
     </div>
   </section>
@@ -382,7 +383,7 @@ nav.top.onlight{color:#171717}
       <div>jiumid@naver.com</div>
     </div>
     <div style="display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-family:'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:15px;color:#f2f2f1">
-      <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram</a>
+      <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram @jiumspace</a>
       <a href="https://www.workboxmg.com" target="_blank" rel="noopener">Workbox</a>
       <a href="https://vietokcorp.com" target="_blank" rel="noopener">Vietok</a>
     </div>
@@ -422,17 +423,17 @@ const HERO = [
 const IG = 'https://www.instagram.com/jiumspace/';
 const PROJECTS = [
   { name:'워크박스 마곡점',   meta:'강서구 마곡 · 공유오피스 · 150평',     cat:'오피스', file:'work-03.jpg', url:'' },
-  { name:'CS쉐어링 홍대점',   meta:'마포구 홍대역 · 사무실 · 150평',        cat:'오피스', file:'work-01.jpg', url:'' },
-  { name:'CS쉐어링 본사',     meta:'강서구 마곡 · 사무실 · 40평',           cat:'오피스', file:'work-02.jpg', url:'' },
+  { name:'CS쉐어링 홍대점',   meta:'마포구 홍대역 · 사무실 · 150평',        cat:'오피스', file:'work-01.jpg', url:'https://www.instagram.com/p/DhFUwOmD8zM/' },
+  { name:'CS쉐어링 본사',     meta:'강서구 마곡 · 사무실 · 40평',           cat:'오피스', file:'work-02.jpg', url:'https://www.instagram.com/p/DhFVVvuj5mZ/' },
   { name:'워크박스 운서점',   meta:'영종도 운서동 · 공유오피스 · 130평',    cat:'오피스', file:'work-04.jpg', url:'https://www.instagram.com/p/DhCA2b1pQc1/' },
-  { name:'일산심리상담센터',  meta:'고양시 일산구 마두동 · 상담센터 · 25평', cat:'오피스', file:'work-08.jpg', url:'' },
+  { name:'일산심리상담센터',  meta:'고양시 일산구 마두동 · 상담센터 · 25평', cat:'오피스', file:'work-08.jpg', url:'https://www.instagram.com/p/DhFUO8uD24P/' },
   { name:'방이편백',          meta:'서초구 서초동 · 요식업 · 60평',         cat:'상업',   file:'work-10.jpg', url:'https://www.instagram.com/p/DhCsa5cEXOs/' },
   { name:'낙조연남',          meta:'마포구 연남동 · 상업공간 · 24평',       cat:'상업',   file:'work-07.jpg', url:'' },
-  { name:'오솔식물카페',      meta:'강서구 발산동 · 카페 · 30평',           cat:'상업',   file:'work-11.jpg', url:'' },
-  { name:'저스트라운지바',    meta:'강북구 수유동 · 라운지바 · 42평',       cat:'상업',   file:'work-12.jpg', url:'' },
-  { name:'견살롱',            meta:'마포구 이대앞 · 애견미용 · 10평',       cat:'상업',   file:'work-05.jpg', url:'' },
-  { name:'캐슬앤파밀리에',    meta:'김포 고촌 · 아파트 · 34평형',           cat:'주거',   file:'work-06.jpg', url:'' },
-  { name:'이편한세상',        meta:'양천구 신정동 · 아파트 · 34평형',       cat:'주거',   file:'work-09.jpg', url:'' }
+  { name:'오솔식물카페',      meta:'강서구 발산동 · 카페 · 30평',           cat:'상업',   file:'work-11.jpg', url:'https://www.instagram.com/p/DhFU8hbDwuE/' },
+  { name:'저스트라운지바',    meta:'강북구 수유동 · 라운지바 · 42평',       cat:'상업',   file:'work-12.jpg', url:'https://www.instagram.com/p/DhFE62VDLpL/' },
+  { name:'견살롱',            meta:'마포구 이대앞 · 애견미용 · 10평',       cat:'상업',   file:'work-05.jpg', url:'https://www.instagram.com/p/DhFUi2Yj0jM/' },
+  { name:'캐슬앤파밀리에',    meta:'김포 고촌 · 아파트 · 34평형',           cat:'주거',   file:'work-06.jpg', url:'https://www.instagram.com/p/DhFU2Rrj-ql/' },
+  { name:'이편한세상',        meta:'양천구 신정동 · 아파트 · 34평형',       cat:'주거',   file:'work-09.jpg', url:'https://www.instagram.com/p/DhFVDM2DyVj/' }
 ];
 
 const STEPS = [
@@ -534,7 +535,7 @@ document.getElementById('stepList').innerHTML = STEPS.map(s =>
     '<p style="margin:0;font-size:17px;line-height:2;color:#3d3d3b">' + s[3] + '</p>' +
   '</div>').join('');
 
-document.getElementById('seasonLine').textContent = SEASON[Math.floor(new Date().getMonth() / 3) % 4];
+document.getElementById('seasonLine').textContent = SEASON[Math.floor(((new Date().getMonth() + 1) % 12) / 3)];
 
 /* ---------- 페이지 전환 ---------- */
 const nav = document.getElementById('nav');
@@ -557,11 +558,17 @@ document.addEventListener('click', e => {
 window.addEventListener('scroll', () => nav.classList.toggle('solid', window.scrollY > 40), { passive: true });
 go(['project', 'process', 'contact'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home');
 
-/* ---------- 문의 폼 (메일 프로그램 열기) ---------- */
+/* ---------- 문의 폼 (휴대폰: 문자 / PC: 메일) ---------- */
 document.getElementById('sendBtn').addEventListener('click', () => {
   const v = id => (document.getElementById(id) || {}).value || '';
   const body = '성함: ' + v('f-name') + '\n연락처: ' + v('f-tel') + '\n공간 종류: ' + v('f-type') + '\n평수: ' + v('f-size') + '\n\n' + v('f-msg');
-  location.href = 'mailto:jiumid@naver.com?subject=' + encodeURIComponent('[홈페이지] 견적 문의') + '&body=' + encodeURIComponent(body);
+  const ua = navigator.userAgent;
+  if (/iPhone|iPad|iPod|Android/i.test(ua)) {
+    const sep = /iPhone|iPad|iPod/i.test(ua) ? '&' : '?';
+    location.href = 'sms:01083341754' + sep + 'body=' + encodeURIComponent('[홈페이지 견적 문의]\n' + body);
+  } else {
+    location.href = 'mailto:jiumid@naver.com?subject=' + encodeURIComponent('[홈페이지] 견적 문의') + '&body=' + encodeURIComponent(body);
+  }
 });
 </script>
 
