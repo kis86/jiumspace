@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261222">
+<link rel="stylesheet" href="/assets/site.css?v=20261222b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.jiumspace.com/"}, {"@type": "ListItem", "position": 2, "name": "프로젝트", "item": "https://www.jiumspace.com/projects/"}, {"@type": "ListItem", "position": 3, "name": "공유오피스", "item": "https://www.jiumspace.com/projects/shared-office"}]}</script>
 <!-- 구글 애널리틱스(GA4): 측정 ID를 받으면 아래 주석을 풀고 G-XXXX 를 바꿉니다
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -58,17 +58,19 @@
   <h1 style="margin:14px 0 0;font-weight:600;font-size:clamp(30px,3.6vw,54px)">공유오피스 시공 사례</h1>
   <p class="body-t" style="margin:16px 0 0">직접 설계·시공하고 운영에 참여해 온 경험으로 만듭니다.</p>
   <nav class="filters" aria-label="분야 선택"><a href="/projects/">전체 <small>16</small></a><a href="/projects/office" data-cat="office">사무실 <small>5</small></a><a href="/projects/shared-office" data-cat="shared" class="on" aria-current="page">공유오피스 <small>2</small></a><a href="/projects/commercial" data-cat="commercial">상업공간 <small>7</small></a><a href="/projects/residential" data-cat="residential">주거공간 <small>2</small></a></nav>
-  <div class="subf"><label class="sel"><span>평수</span><select data-f="py"><option value="">전체</option><option value="0-20">20평 이하</option><option value="20-40">20~40평</option><option value="40-80">40~80평</option><option value="80-99999">80평 이상</option></select></label></div>
+  <div class="subf"><label class="sel"><span>평수</span><select data-f="py"><option value="">전체</option><option value="0-20">20평 이하</option><option value="20-40">20~40평</option><option value="40-80">40~80평</option><option value="80-99999">80평 이상</option></select></label><label class="sel"><span>공사 예산</span><select data-f="bd"><option value="">전체</option><option value="0-2000">2,000만 원 이하</option><option value="2000-3000">2,000만~3,000만 원</option><option value="3000-5000">3,000만~5,000만 원</option><option value="5000-10000">5,000만~1억 원</option><option value="10000-1000000000">1억 원 이상</option></select></label></div>
   <p class="muted" id="noMatch" hidden style="margin-top:40px">선택한 조건에 맞는 현장이 아직 없습니다. 조건을 바꾸거나 <a href="/contact" style="border-bottom:1px solid currentColor">견적 상담</a>으로 문의해 주세요.</p>
   <div class="pgrid" id="plist" style="margin-top:48px">
-    <a class="pcard" href="/projects/workbox-magok" data-reveal data-py="150.0" data-lo="" data-hi="">
+    <a class="pcard" href="/projects/workbox-magok" data-reveal data-py="150.0" data-lo="30000" data-hi="39999">
   <div class="ph"><img class="fill" src="/images/p/workbox-magok-03-s.webp" srcset="/images/p/workbox-magok-03-s.webp 760w, /images/p/workbox-magok-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="워크박스 마곡점 공유오피스 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>워크박스 마곡점</b><span>공유오피스</span></div>
   <div class="mt">강서구 마곡 · 공유오피스 · 150평</div>
-</a><a class="pcard" href="/projects/workbox-unseo" data-reveal data-py="130.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 3억원대</div>
+</a><a class="pcard" href="/projects/workbox-unseo" data-reveal data-py="130.0" data-lo="20000" data-hi="25000">
   <div class="ph"><img class="fill" src="/images/p/workbox-unseo-01-s.webp" srcset="/images/p/workbox-unseo-01-s.webp 760w, /images/p/workbox-unseo-01.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="워크박스 운서점 공유오피스 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>워크박스 운서점</b><span>공유오피스</span></div>
   <div class="mt">인천 중구 운서동 · 공유오피스 · 130평</div>
+  <div class="pr">공사 예산 2억~2.5억원대</div>
 </a>
   </div>
   <a class="archlink" href="/projects/archive"><span>지난 현장 · ARCHIVE</span><span class="muted">2016년부터 지나온 현장 기록 보기 →</span></a>
@@ -121,6 +123,6 @@
   <a href="sms:01083341754">문자</a>
   <a href="/contact">견적 문의</a>
 </div>
-<script src="/assets/site.js?v=20261222" defer></script>
+<script src="/assets/site.js?v=20261222b" defer></script>
 </body>
 </html>

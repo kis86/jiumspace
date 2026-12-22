@@ -26,7 +26,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css?v=20261222">
+<link rel="stylesheet" href="/assets/site.css?v=20261222b">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "홈", "item": "https://www.jiumspace.com/"}, {"@type": "ListItem", "position": 2, "name": "프로젝트", "item": "https://www.jiumspace.com/projects/"}]}</script>
 <!-- 구글 애널리틱스(GA4): 측정 ID를 받으면 아래 주석을 풀고 G-XXXX 를 바꿉니다
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
@@ -58,73 +58,89 @@
   <h1 style="margin:14px 0 0;font-weight:600;font-size:clamp(30px,3.6vw,54px)">지음이 지은 공간</h1>
   <p class="body-t" style="margin:16px 0 0">현장을 누르면 지역, 면적, 공사 기간과 현장 사진을 볼 수 있습니다.</p>
   <nav class="filters" aria-label="분야 선택"><a href="/projects/" class="on" aria-current="page">전체 <small>16</small></a><a href="/projects/office" data-cat="office">사무실 <small>5</small></a><a href="/projects/shared-office" data-cat="shared">공유오피스 <small>2</small></a><a href="/projects/commercial" data-cat="commercial">상업공간 <small>7</small></a><a href="/projects/residential" data-cat="residential">주거공간 <small>2</small></a></nav>
-  <div class="subf"><label class="sel"><span>평수</span><select data-f="py"><option value="">전체</option><option value="0-20">20평 이하</option><option value="20-40">20~40평</option><option value="40-80">40~80평</option><option value="80-99999">80평 이상</option></select></label></div>
+  <div class="subf"><label class="sel"><span>평수</span><select data-f="py"><option value="">전체</option><option value="0-20">20평 이하</option><option value="20-40">20~40평</option><option value="40-80">40~80평</option><option value="80-99999">80평 이상</option></select></label><label class="sel"><span>공사 예산</span><select data-f="bd"><option value="">전체</option><option value="0-2000">2,000만 원 이하</option><option value="2000-3000">2,000만~3,000만 원</option><option value="3000-5000">3,000만~5,000만 원</option><option value="5000-10000">5,000만~1억 원</option><option value="10000-1000000000">1억 원 이상</option></select></label></div>
   <p class="muted" id="noMatch" hidden style="margin-top:40px">선택한 조건에 맞는 현장이 아직 없습니다. 조건을 바꾸거나 <a href="/contact" style="border-bottom:1px solid currentColor">견적 상담</a>으로 문의해 주세요.</p>
   <div class="pgrid" id="plist" style="margin-top:48px">
-    <a class="pcard" href="/projects/workbox-magok" data-reveal data-py="150.0" data-lo="" data-hi="">
+    <a class="pcard" href="/projects/workbox-magok" data-reveal data-py="150.0" data-lo="30000" data-hi="39999">
   <div class="ph"><img class="fill" src="/images/p/workbox-magok-03-s.webp" srcset="/images/p/workbox-magok-03-s.webp 760w, /images/p/workbox-magok-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="워크박스 마곡점 공유오피스 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>워크박스 마곡점</b><span>공유오피스</span></div>
   <div class="mt">강서구 마곡 · 공유오피스 · 150평</div>
-</a><a class="pcard" href="/projects/workbox-unseo" data-reveal data-py="130.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 3억원대</div>
+</a><a class="pcard" href="/projects/workbox-unseo" data-reveal data-py="130.0" data-lo="20000" data-hi="25000">
   <div class="ph"><img class="fill" src="/images/p/workbox-unseo-01-s.webp" srcset="/images/p/workbox-unseo-01-s.webp 760w, /images/p/workbox-unseo-01.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="워크박스 운서점 공유오피스 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>워크박스 운서점</b><span>공유오피스</span></div>
   <div class="mt">인천 중구 운서동 · 공유오피스 · 130평</div>
-</a><a class="pcard" href="/projects/cs-magok" data-reveal data-py="40.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 2억~2.5억원대</div>
+</a><a class="pcard" href="/projects/cs-magok" data-reveal data-py="40.0" data-lo="5000" data-hi="6000">
   <div class="ph"><img class="fill" src="/images/p/cs-magok-01-s.webp" srcset="/images/p/cs-magok-01-s.webp 760w, /images/p/cs-magok-01.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="CS쉐어링 본사 사무실 (CS 전문 텔레마케팅) 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>CS쉐어링 본사</b><span>사무실</span></div>
   <div class="mt">강서구 마곡 · 사무실 (CS 전문 텔레마케팅) · 40평</div>
-</a><a class="pcard" href="/projects/cs-hongdae" data-reveal data-py="150.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 5,000~6,000만원대</div>
+</a><a class="pcard" href="/projects/cs-hongdae" data-reveal data-py="150.0" data-lo="10000" data-hi="15000">
   <div class="ph"><img class="fill" src="/images/p/cs-hongdae-03-s.webp" srcset="/images/p/cs-hongdae-03-s.webp 760w, /images/p/cs-hongdae-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="CS쉐어링 홍대점 사무실 (CS 전문 텔레마케팅) 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>CS쉐어링 홍대점</b><span>사무실</span></div>
   <div class="mt">마포구 홍대 · 사무실 (CS 전문 텔레마케팅) · 150평</div>
-</a><a class="pcard" href="/projects/magoknaru-architects" data-reveal data-py="" data-lo="" data-hi="">
+  <div class="pr">공사 예산 1억~1.5억원대</div>
+</a><a class="pcard" href="/projects/magoknaru-architects" data-reveal data-py="" data-lo="1500" data-hi="2000">
   <div class="ph"><img class="fill" src="/images/p/magoknaru-architects-04-s.webp" srcset="/images/p/magoknaru-architects-04-s.webp 760w, /images/p/magoknaru-architects-04.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="진우종합건축사사무소 사무실 (건축사사무소) 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>진우종합건축사사무소</b><span>사무실</span></div>
   <div class="mt">강서구 마곡나루 · 사무실 (건축사사무소)</div>
-</a><a class="pcard" href="/projects/tdm-group-hq" data-reveal data-py="" data-lo="" data-hi="">
+  <div class="pr">공사 예산 1,500~2,000만원대</div>
+</a><a class="pcard" href="/projects/tdm-group-hq" data-reveal data-py="" data-lo="10000" data-hi="15000">
   <div class="ph"><img class="fill" src="/images/p/tdm-group-hq-08-s.webp" srcset="/images/p/tdm-group-hq-08-s.webp 760w, /images/p/tdm-group-hq-08.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="티디엠그룹 본사 사무실 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>티디엠그룹 본사</b><span>사무실</span></div>
   <div class="mt">도봉구 쌍문동 · 사무실</div>
-</a><a class="pcard" href="/projects/ilsan-counseling" data-reveal data-py="25.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 1억~1.5억원대</div>
+</a><a class="pcard" href="/projects/ilsan-counseling" data-reveal data-py="25.0" data-lo="3000" data-hi="4000">
   <div class="ph"><img class="fill" src="/images/p/ilsan-counseling-02-s.webp" srcset="/images/p/ilsan-counseling-02-s.webp 760w, /images/p/ilsan-counseling-02.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="일산심리상담센터 상담센터 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>일산심리상담센터</b><span>사무실</span></div>
   <div class="mt">고양시 일산동구 마두동 · 상담센터 · 25평</div>
-</a><a class="pcard" href="/projects/osol-plant-cafe" data-reveal data-py="30.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 3,000~4,000만원대</div>
+</a><a class="pcard" href="/projects/osol-plant-cafe" data-reveal data-py="30.0" data-lo="4000" data-hi="5000">
   <div class="ph"><img class="fill" src="/images/p/osol-plant-cafe-02-s.webp" srcset="/images/p/osol-plant-cafe-02-s.webp 760w, /images/p/osol-plant-cafe-02.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="오솔식물카페 카페 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>오솔식물카페</b><span>상업공간</span></div>
   <div class="mt">강서구 발산동 · 카페 · 30평</div>
-</a><a class="pcard" href="/projects/bangi-pyeonbaek" data-reveal data-py="60.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 4,000~5,000만원대</div>
+</a><a class="pcard" href="/projects/bangi-pyeonbaek" data-reveal data-py="60.0" data-lo="7000" data-hi="8000">
   <div class="ph"><img class="fill" src="/images/p/bangi-pyeonbaek-03-s.webp" srcset="/images/p/bangi-pyeonbaek-03-s.webp 760w, /images/p/bangi-pyeonbaek-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="방이편백 음식점 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>방이편백</b><span>상업공간</span></div>
   <div class="mt">서초구 서초동 · 음식점 · 60평</div>
-</a><a class="pcard" href="/projects/nakjo-yeonnam" data-reveal data-py="24.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 7,000~8,000만원대</div>
+</a><a class="pcard" href="/projects/nakjo-yeonnam" data-reveal data-py="24.0" data-lo="2000" data-hi="3000">
   <div class="ph"><img class="fill" src="/images/p/nakjo-yeonnam-03-s.webp" srcset="/images/p/nakjo-yeonnam-03-s.webp 760w, /images/p/nakjo-yeonnam-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="낙조연남 루프탑 카페 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>낙조연남</b><span>상업공간</span></div>
   <div class="mt">마포구 연남동 · 루프탑 카페 · 24평</div>
-</a><a class="pcard" href="/projects/just-lounge-bar" data-reveal data-py="42.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 2,000~3,000만원대</div>
+</a><a class="pcard" href="/projects/just-lounge-bar" data-reveal data-py="42.0" data-lo="9000" data-hi="10000">
   <div class="ph"><img class="fill" src="/images/p/just-lounge-bar-06-s.webp" srcset="/images/p/just-lounge-bar-06-s.webp 760w, /images/p/just-lounge-bar-06.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="저스트라운지바 라운지바 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>저스트라운지바</b><span>상업공간</span></div>
   <div class="mt">강북구 수유동 · 라운지바 · 42평</div>
-</a><a class="pcard" href="/projects/gyeon-salon" data-reveal data-py="10.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 9,000만원~1억원대</div>
+</a><a class="pcard" href="/projects/gyeon-salon" data-reveal data-py="10.0" data-lo="1000" data-hi="1500">
   <div class="ph"><img class="fill" src="/images/p/gyeon-salon-01-s.webp" srcset="/images/p/gyeon-salon-01-s.webp 760w, /images/p/gyeon-salon-01.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="견살롱 애견미용실 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>견살롱</b><span>상업공간</span></div>
   <div class="mt">마포구 이대앞 · 애견미용실 · 10평</div>
-</a><a class="pcard" href="/projects/vvbetter-showroom" data-reveal data-py="" data-lo="" data-hi="">
+  <div class="pr">공사 예산 1,000~1,500만원대</div>
+</a><a class="pcard" href="/projects/vvbetter-showroom" data-reveal data-py="" data-lo="1500" data-hi="2000">
   <div class="ph"><img class="fill" src="/images/p/vvbetter-showroom-01-s.webp" srcset="/images/p/vvbetter-showroom-01-s.webp 760w, /images/p/vvbetter-showroom-01.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="브이브이베러 쇼룸 화장품 쇼룸 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>브이브이베러 쇼룸</b><span>상업공간</span></div>
   <div class="mt">영등포구 양평동 · 화장품 쇼룸</div>
-</a><a class="pcard" href="/projects/bupyeong-myo-house" data-reveal data-py="" data-lo="" data-hi="">
+  <div class="pr">공사 예산 1,500~2,000만원대</div>
+</a><a class="pcard" href="/projects/bupyeong-myo-house" data-reveal data-py="" data-lo="1500" data-hi="2000">
   <div class="ph"><img class="fill" src="/images/p/bupyeong-myo-house-04-s.webp" srcset="/images/p/bupyeong-myo-house-04-s.webp 760w, /images/p/bupyeong-myo-house-04.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="묘하우스 고양이 분양샵 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>묘하우스</b><span>상업공간</span></div>
   <div class="mt">인천 부평구 · 고양이 분양샵</div>
-</a><a class="pcard" href="/projects/castle-famille" data-reveal data-py="34.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 1,500~2,000만원대</div>
+</a><a class="pcard" href="/projects/castle-famille" data-reveal data-py="34.0" data-lo="6000" data-hi="7000">
   <div class="ph"><img class="fill" src="/images/p/castle-famille-03-s.webp" srcset="/images/p/castle-famille-03-s.webp 760w, /images/p/castle-famille-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="캐슬앤파밀리에 아파트 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>캐슬앤파밀리에</b><span>주거공간</span></div>
   <div class="mt">김포시 고촌읍 · 아파트 · 34평형</div>
-</a><a class="pcard" href="/projects/e-pyeonhan-sinjeong" data-reveal data-py="34.0" data-lo="" data-hi="">
+  <div class="pr">공사 예산 6,000~7,000만원대</div>
+</a><a class="pcard" href="/projects/e-pyeonhan-sinjeong" data-reveal data-py="34.0" data-lo="7000" data-hi="8000">
   <div class="ph"><img class="fill" src="/images/p/e-pyeonhan-sinjeong-02-s.webp" srcset="/images/p/e-pyeonhan-sinjeong-02-s.webp 760w, /images/p/e-pyeonhan-sinjeong-02.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="e편한세상 신정 아파트 인테리어" loading="lazy" decoding="async"></div>
   <div class="nm"><b>e편한세상 신정</b><span>주거공간</span></div>
   <div class="mt">양천구 신정동 · 아파트 · 34평형</div>
+  <div class="pr">공사 예산 7,000~8,000만원대</div>
 </a>
   </div>
   <a class="archlink" href="/projects/archive"><span>지난 현장 · ARCHIVE</span><span class="muted">2016년부터 지나온 현장 기록 보기 →</span></a>
@@ -177,6 +193,6 @@
   <a href="sms:01083341754">문자</a>
   <a href="/contact">견적 문의</a>
 </div>
-<script src="/assets/site.js?v=20261222" defer></script>
+<script src="/assets/site.js?v=20261222b" defer></script>
 </body>
 </html>
