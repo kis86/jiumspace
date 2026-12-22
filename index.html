@@ -2,114 +2,39 @@
 <html lang="ko">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="icon" href="/favicon.ico" sizes="any">
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<meta name="theme-color" content="#141414">
-<title>지음공간 JIUMSPACE | 강서·마곡 사무실·상가 인테리어</title>
-<meta name="description" content="지음공간(JIUMSPACE)은 2015년부터 183개의 공간을 지었습니다. 서울 강서 마곡 사무실·상가·매장 인테리어 설계와 시공, 3D 디자인. 하자 보수 1년 무상, 접수 후 48시간 내 방문.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>지음공간 JIUMSPACE | 마곡·강서 사무실·상가 인테리어 설계 시공</title>
+<meta name="description" content="2015년부터 183개의 공간. 강서·마곡을 중심으로 사무실, 공유오피스, 상업공간, 주거 인테리어를 대표가 직접 설계·시공하고 끝까지 책임집니다.">
 <link rel="canonical" href="https://www.jiumspace.com/">
-
-<!-- 오픈그래프 (카카오톡·페이스북 공유 미리보기) -->
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="지음공간 JIUMSPACE">
-<meta property="og:title" content="지음공간 JIUMSPACE | 강서·마곡 사무실·상가 인테리어">
-<meta property="og:description" content="2015년부터 183개의 공간을 지었습니다. 설계와 시공을 한 팀이 맡습니다.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="지음공간 JIUMSPACE | 마곡·강서 사무실·상가 인테리어 설계 시공">
+<meta property="og:description" content="2015년부터 183개의 공간. 강서·마곡을 중심으로 사무실, 공유오피스, 상업공간, 주거 인테리어를 대표가 직접 설계·시공하고 끝까지 책임집니다.">
 <meta property="og:url" content="https://www.jiumspace.com/">
 <meta property="og:image" content="https://www.jiumspace.com/images/og-jiumspace.jpg">
 <meta name="twitter:card" content="summary_large_image">
-
-<!-- 네이버 서치어드바이저 인증: 발급받은 코드를 content에 넣고 아래 줄의 주석을 해제하세요 -->
-<meta name="naver-site-verification" content="59186e5b15f725afdfb6570aea19e1084ea1010c" />
-
-<link rel="preconnect" href="https://cdn.jsdelivr.net">
-<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<meta name="naver-site-verification" content="59186e5b15f725afdfb6570aea19e1084ea1010c">
+<meta name="theme-color" content="#141414">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script>try{if(sessionStorage.getItem('jiumIntro'))document.documentElement.classList.add('seen');else sessionStorage.setItem('jiumIntro','1')}catch(e){}</script>
+<script>try{if(location.search.indexOf('utm_')>-1)sessionStorage.setItem('jiumUtm',location.search)}catch(e){}</script>
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@300;400;500&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-
-<style>
-/* ===== 기본 ===== */
-html,body{margin:0;padding:0;background:#ebe7e0}
-*{box-sizing:border-box}
-body{font-family:Pretendard,sans-serif;color:#171717;overflow-x:hidden}
-a{color:inherit;text-decoration:none}
-a:hover{color:#5d5d5b}
-button,input,textarea{font-family:inherit}
-img{display:block;width:100%;height:100%;object-fit:cover}
-::selection{background:#171717;color:#f2f2f1}
-:focus-visible{outline:1px solid #171717;outline-offset:3px}
-
-/* 사진이 없는 자리에 깔리는 방안지(모눈종이) — 이미지 파일이 아니라 코드로 그립니다 */
-.grid-paper{background-color:#e2ddd5;
-  background-image:repeating-linear-gradient(0deg,#d2ccc2 0 1px,transparent 1px 16px),
-                   repeating-linear-gradient(90deg,#d2ccc2 0 1px,transparent 1px 16px)}
-.rail::-webkit-scrollbar{height:0}
-.rail{scrollbar-width:none}
-
-/* ===== 사진 톤 =====
-   기본: 모노톤(색을 걷어내고 남은 색만 살짝 살림)
-   포인트 색을 지정한 첫 화면 사진은 아래 SVG 필터가 대신 처리합니다 */
-.mono img{filter:grayscale(.72) saturate(1.45) contrast(1.04)}
-.pt img{filter:none}
-
-/* ===== 스크롤 등장 애니메이션 ===== */
-@keyframes reveal{from{opacity:0;transform:translateY(26px)}to{opacity:1;transform:none}}
-[data-reveal]{opacity:1}
-@supports (animation-timeline: view()){
-  [data-reveal]{animation:reveal 1s cubic-bezier(.2,.7,.2,1) both;animation-timeline:view();animation-range:entry 0% cover 24%}
-}
-@keyframes scrollTick{0%{transform:scaleY(0);transform-origin:top}45%{transform:scaleY(1);transform-origin:top}55%{transform:scaleY(1);transform-origin:bottom}100%{transform:scaleY(0);transform-origin:bottom}}
-
-/* ===== 첫 화면 인트로 (J → JIUM → 왼쪽 위) =====
-   기본은 꺼져 있습니다. 켜려면 본문 아래쪽 <!-- 인트로 --> 블록의 주석을 해제하세요 */
-@keyframes introVeil{0%,62%{opacity:1}90%,100%{opacity:0;visibility:hidden}}
-@keyframes introMark{
-  0%{font-size:50vw;left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.02em}
-  22%{font-size:50vw;left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.02em}
-  42%{font-size:var(--intro-mid);left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.06em}
-  62%{font-size:var(--intro-mid);left:50%;top:50%;transform:translate(-50%,-50%);letter-spacing:.06em}
-  100%{font-size:var(--intro-end);left:var(--intro-x);top:var(--intro-y);transform:translate(0,-50%);letter-spacing:.26em}}
-:root{--intro-mid:15vw;--intro-end:22px;--intro-x:40px;--intro-y:33px}
-@media (max-width:900px){:root{--intro-mid:11vw;--intro-end:18px;--intro-x:22px;--intro-y:28px}}
-@keyframes introJ{0%{opacity:1}22%{opacity:1}42%{opacity:.9}100%{opacity:.9}}
-@keyframes introRest{0%,18%{opacity:0;max-width:0}42%{opacity:.9;max-width:92vw}62%{opacity:.9;max-width:92vw}100%{opacity:1;max-width:92vw}}
-
-/* ===== 레이아웃 ===== */
-.pad{padding-left:40px;padding-right:40px}
-.wrap{max-width:1440px;margin:0 auto}
-nav.top{position:fixed;top:0;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;
-  padding:22px 40px;transition:padding .35s,background .35s,color .35s;color:#f7f7f6;border-bottom:1px solid transparent}
-nav.top.solid{padding:14px 40px;background:#ebe7e0;color:#171717;border-bottom-color:#d3cdc3}
-nav.top.onlight{color:#171717}
-.mob-nav{display:none}
-.mobile-bar{display:none}
-
-/* ===== 모바일 ===== */
-@media (max-width:900px){
-  .pad{padding-left:22px;padding-right:22px}
-  nav.top{padding:16px 22px}
-  nav.top.solid{padding:12px 22px}
-  .cols{grid-template-columns:1fr !important;gap:40px !important}
-  .desk{display:none !important}
-  .mob-nav{display:flex !important;align-items:center;gap:14px;font-size:14px !important}
-  nav.top .logo{font-size:18px !important;letter-spacing:.16em !important}
-  nav.top .logo + span{display:none}
-  .mobile-bar{display:grid !important}
-  body{padding-bottom:58px}
-  .hero-desktop{display:none !important}
-  .row4{grid-template-columns:1fr !important}
-  .prow{grid-template-columns:1fr !important;gap:6px !important}
-  .prow span.pyear{text-align:left !important}
-}
-@media (min-width:901px){ .hero-mobile{display:none !important} }
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;500&family=IBM+Plex+Mono:wght@400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/site.css?v=20261222">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "HomeAndConstructionBusiness", "@id": "https://www.jiumspace.com/#business", "name": "지음공간", "alternateName": ["JIUMSPACE", "지음인테리어디자인"], "url": "https://www.jiumspace.com/", "image": "https://www.jiumspace.com/images/og-jiumspace.jpg", "telephone": "+82-2-2088-0195", "email": "jiumid@naver.com", "foundingDate": "2015", "founder": {"@type": "Person", "name": "김인수"}, "address": {"@type": "PostalAddress", "streetAddress": "마곡중앙1로 10 한일노벨리아타워 801호", "addressLocality": "강서구", "addressRegion": "서울특별시", "postalCode": "07807", "addressCountry": "KR"}, "areaServed": ["서울 강서구", "마곡", "서울특별시", "경기도", "인천광역시"], "sameAs": ["https://www.instagram.com/jiumspace/"]}</script>
+<!-- 구글 애널리틱스(GA4): 측정 ID를 받으면 아래 주석을 풀고 G-XXXX 를 바꿉니다
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+-->
 </head>
-<body>
-
-<!-- 사진 포인트 색 필터. 전체는 모노톤으로 내리고 지정한 색조만 남깁니다.
-     slope 값을 올리면 강조 범위가 넓어지고, saturate 값을 올리면 색이 진해집니다. -->
+<body data-page="home">
+<script>(function(){var h=location.hash.slice(1),m={project:'/projects/',process:'/process',contact:'/contact'};if(m[h])location.replace(m[h]);})()</script>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
   <filter id="ptWood" color-interpolation-filters="sRGB">
     <feColorMatrix in="SourceGraphic" type="saturate" values="0.14" result="base"/>
@@ -148,440 +73,183 @@ nav.top.onlight{color:#171717}
   </filter>
 </defs></svg>
 
-<!-- 인트로: J → JIUMSPACE → 왼쪽 위 로고 자리로 -->
-<div class="intro" aria-hidden="true" style="position:fixed;inset:0;z-index:200;background:#141414;pointer-events:none;animation:introVeil 4.1s cubic-bezier(.6,0,.25,1) forwards">
-  <div style="position:absolute;display:flex;align-items:baseline;white-space:nowrap;font-family:'Barlow Condensed',sans-serif;font-weight:500;line-height:.82;letter-spacing:.02em;color:#f7f7f6;animation:introMark 4.1s cubic-bezier(.6,0,.25,1) forwards">
-    <span style="animation:introJ 4.1s cubic-bezier(.6,0,.25,1) forwards">J</span>
-    <span style="overflow:hidden;animation:introRest 4.1s cubic-bezier(.6,0,.25,1) forwards">IUMSPACE</span>
+<div class="intro" aria-hidden="true"><div class="mark"><span class="j">J</span><span class="rest">IUMSPACE</span></div></div>
+<a class="skip" href="#main">본문 바로가기</a>
+<nav class="top" id="nav" aria-label="주 메뉴">
+  <a href="/" class="logo" aria-label="지음공간 JIUMSPACE 홈">JIUMSPACE</a>
+  <div class="navlinks">
+    <a href="/about">회사 소개</a>
+    <a href="/projects/">프로젝트</a>
+    <a href="/process">진행 과정</a>
+    <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener" class="ig">INSTAGRAM @jiumspace</a>
+    <a href="/contact" class="btn-line">견적 문의</a>
   </div>
-</div>
-
-<nav class="top" id="nav">
-  <a href="#home" data-go="home" style="display:flex;align-items:baseline;gap:10px">
-    <span class="logo" style="font-family:'Barlow Condensed',sans-serif;font-size:22px;letter-spacing:.26em;font-weight:500">JIUMSPACE</span>
-    <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.12em">+</span>
-  </a>
-  <div class="desk" style="display:flex;align-items:center;gap:28px;font-family:'Barlow Condensed',sans-serif;font-size:16px;letter-spacing:.16em;text-transform:uppercase">
-    <a href="#project" data-go="project" data-navlink="project">Project</a>
-    <a href="#process" data-go="process" data-navlink="process">Process</a>
-    <a href="#contact" data-go="contact" data-navlink="contact">Contact</a>
-    <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram @jiumspace</a>
-    <a href="#contact" data-go="contact" style="border:1px solid currentColor;padding:9px 18px;font-family:Pretendard,sans-serif;font-size:14px;letter-spacing:normal">견적 문의</a>
-  </div>
-  <div class="mob-nav" style="font-family:'Barlow Condensed',sans-serif;font-size:15px;letter-spacing:.14em;text-transform:uppercase">
-    <a href="#project" data-go="project" data-navlink="project">Project</a>
-    <a href="#process" data-go="process" data-navlink="process">Process</a>
+  <div class="mob-nav">
+    <a href="/about">소개</a>
+    <a href="/projects/">프로젝트</a>
+    <a href="/process">과정</a>
+    <a href="/contact">문의</a>
   </div>
 </nav>
 
-<!-- ================= HOME ================= -->
-<div data-page="home">
-  <section style="position:relative;height:100vh;min-height:600px;width:100%;overflow:hidden;background:#141414">
-    <div class="grid-paper" style="position:absolute;inset:0;opacity:.14"></div>
-    <div id="heroLayers"></div>
-    <div style="position:absolute;inset:0;z-index:3;background:linear-gradient(180deg,rgba(20,20,20,.55) 0%,rgba(20,20,20,.1) 34%,rgba(20,20,20,.62) 62%,rgba(20,20,20,.82) 100%);pointer-events:none"></div>
-
-    <div class="pad" style="position:absolute;z-index:4;left:0;right:0;bottom:64px;display:flex;align-items:flex-end;justify-content:space-between;gap:30px">
-      <div style="pointer-events:none;max-width:760px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#d8d8d5">SINCE 2015 — 183 PROJECTS</div>
-        <p style="margin:20px 0 0;font-size:18px;line-height:1.85;color:#dcdcd9;max-width:34em">강서·마곡에서 사무실과 상가를 설계하고 시공합니다.</p>
-      </div>
-      <div style="display:flex;align-items:flex-end;gap:26px;color:#f7f7f6">
-        <div class="desk" id="heroTabs" style="display:flex;flex-direction:column;gap:11px;align-items:flex-end"></div>
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:13px;display:flex;flex-direction:column;align-items:center;gap:7px">
-          <span id="heroNow">01</span>
-          <span style="width:1px;height:24px;background:#8f8f8c"></span>
-          <span style="color:#b9b9b5" id="heroTotal">04</span>
-        </div>
+<main id="main">
+<section class="hero" id="hero" aria-label="대표 프로젝트">
+  <div class="grid-paper" style="position:absolute;inset:0;opacity:.14"></div>
+  <div class="layer mono" style="opacity:1;z-index:2"><img class="fill hero-d" src="/images/hero-workbox-magok.webp" alt="워크박스 마곡점" fetchpriority="high" style="object-position:50% 50%"><img class="fill hero-m" src="/images/hero-workbox-magok-m.webp" alt="" fetchpriority="high"></div><div class="layer pt" style="opacity:0;z-index:1;filter:url(#ptGreen)"><img class="fill hero-d" data-src="/images/hero-osol.webp" alt="오솔식물카페" style="object-position:50% 50%"><img class="fill hero-m" data-src="/images/hero-osol-m.webp" alt=""></div><div class="layer pt" style="opacity:0;z-index:1;filter:url(#ptGreen)"><img class="fill hero-d" data-src="/images/hero-cs.webp" alt="CS쉐어링 본사" style="object-position:50% 50%"><img class="fill hero-m" data-src="/images/hero-cs-m.webp" alt=""></div><div class="layer pt" style="opacity:0;z-index:1;filter:url(#ptWood)"><img class="fill hero-d" data-src="/images/hero-bangi.webp" alt="방이편백" style="object-position:50% 50%"><img class="fill hero-m" data-src="/images/hero-bangi-m.webp" alt=""></div><div class="layer pt" style="opacity:0;z-index:1;filter:url(#ptWood)"><img class="fill hero-d" data-src="/images/hero-castle.webp" alt="캐슬앤파밀리에" style="object-position:50% 50%"><img class="fill hero-m" data-src="/images/hero-castle-m.webp" alt=""></div>
+  <div class="shade"></div>
+  <div class="pad copy">
+    <div style="max-width:820px">
+      <div class="mono-f" style="font-size:12px;letter-spacing:.12em;color:#d8d8d5">SINCE 2015 — 183 PROJECTS</div>
+      <h1><span>직접 설계하고,</span><span>직접 시공하고,</span><span>끝까지 책임집니다.</span></h1>
+      <p class="sub">2015년부터 이어온 183개의 공간. 강서·마곡을 중심으로 사무실과 상업공간을 설계하고 시공합니다.</p>
+      <div class="ctas">
+        <a class="btn on-photo fillw" href="/projects/">시공 사례 보기</a>
+        <a class="btn on-photo" href="/contact">견적 상담 신청</a>
       </div>
     </div>
-
-    <div class="desk" style="position:absolute;z-index:4;left:40px;top:52%;display:flex;align-items:center;gap:12px;transform:rotate(-90deg);transform-origin:left center;color:#d8d8d5;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.24em">
-      <span>SCROLL</span>
-      <span style="width:40px;height:1px;background:#b9b9b5;animation:scrollTick 2.4s ease-in-out infinite"></span>
+    <div style="display:flex;align-items:flex-end;gap:26px">
+      <div class="tabs"><button type="button" aria-pressed="true">워크박스 마곡점</button><button type="button" aria-pressed="false">오솔식물카페</button><button type="button" aria-pressed="false">CS쉐어링 본사</button><button type="button" aria-pressed="false">방이편백</button><button type="button" aria-pressed="false">캐슬앤파밀리에</button></div>
+      <div class="count"><span id="heroNow">01</span><i></i><span>05</span></div>
     </div>
-  </section>
-
-  <section class="pad wrap" style="padding-top:130px">
-    <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">WE ARE</div>
-    <p data-reveal style="margin:28px 0 0;font-weight:500;font-size:clamp(23px,2.7vw,42px);line-height:1.6;max-width:19em">지음공간의 '지음'은 '짓다'에서 온 이름입니다. 2015년부터 183개의 공간을 짓는 동안, 도면에서 정한 것이 현장에서 그대로 남게 하는 일에 집중했습니다.</p>
-  </section>
-
-  <section class="pad wrap cols" style="padding-top:70px;padding-bottom:130px;display:grid;grid-template-columns:.9fr 1.1fr;gap:66px;align-items:end">
-    <div class="mono" data-reveal style="position:relative;aspect-ratio:3/4;border:1px solid #171717">
-      <div class="grid-paper" style="position:absolute;inset:0"></div>
-      <img src="images/about.jpg" alt="지음 작업 현장" loading="lazy" onerror="this.style.display='none'" style="position:absolute;inset:0">
-    </div>
-    <div data-reveal>
-      <div class="row4" style="display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #171717">
-        <div style="padding:24px 18px 0 0;border-right:1px solid #d3cdc3">
-          <div style="font-family:'Barlow Condensed',sans-serif;font-size:46px;line-height:1">183</div>
-          <div style="margin-top:8px;font-size:15px;color:#5d5d5b">누적 시공 실적</div>
-        </div>
-        <div style="padding:24px 18px 0;border-right:1px solid #d3cdc3">
-          <div style="font-family:'Barlow Condensed',sans-serif;font-size:46px;line-height:1">2015</div>
-          <div style="margin-top:8px;font-size:15px;color:#5d5d5b">설립 연도</div>
-        </div>
-        <div style="padding:24px 0 0 18px">
-          <div style="font-family:'Barlow Condensed',sans-serif;font-size:46px;line-height:1">48<span style="font-size:22px">h</span></div>
-          <div style="margin-top:8px;font-size:15px;color:#5d5d5b">하자 접수 후 방문</div>
-        </div>
-      </div>
-      <p style="margin:50px 0 0;font-size:17px;line-height:2;color:#3d3d3b;max-width:30em">설계와 시공을 한 팀이 맡습니다. 사무실과 상가 인테리어를 가장 많이 해왔고, 강서·마곡을 중심으로 마포·용산·강남까지 진행합니다. 주거 공간도 같은 기준으로 진행합니다. 하자 보수는 1년 무상, 접수 후 48시간 안에 현장을 방문합니다.</p>
-      <a href="#process" data-go="process" style="display:inline-flex;align-items:center;gap:12px;margin-top:36px;font-family:'Barlow Condensed',sans-serif;letter-spacing:.18em;text-transform:uppercase;font-size:15px;border-bottom:1px solid #171717;padding-bottom:7px">More <span>→</span></a>
-    </div>
-  </section>
-
-  <section style="padding-bottom:130px">
-    <div class="pad wrap" style="padding-bottom:16px;display:flex;align-items:baseline;justify-content:space-between;border-bottom:1px solid #171717">
-      <h2 style="margin:0;font-family:'Barlow Condensed',sans-serif;font-weight:400;font-size:clamp(30px,3.4vw,52px)">Selected Projects</h2>
-      <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#5d5d5b">DRAG / SCROLL →</span>
-    </div>
-    <div id="rail" class="rail pad" style="margin-top:42px;display:flex;gap:24px;overflow-x:auto"></div>
-  </section>
-
-  <section class="pad wrap" style="padding-bottom:130px">
-    <div data-reveal style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b;margin-bottom:30px">FIELDS</div>
-    <div class="row4" style="display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid #171717;border-left:1px solid #d3cdc3">
-      <a href="#project" data-go="project" data-reveal style="display:block;padding:28px 22px 32px;border-right:1px solid #d3cdc3;border-bottom:1px solid #d3cdc3">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5d5d5b">01</div>
-        <div style="margin-top:12px;font-size:22px;font-weight:600">사무실 · 오피스</div>
-        <div style="margin-top:10px;font-size:15px;line-height:1.8;color:#5d5d5b">업무 동선과 회의실, 전기·조명 계획까지 함께 설계합니다.</div>
-      </a>
-      <a href="#project" data-go="project" data-reveal style="display:block;padding:28px 22px 32px;border-right:1px solid #d3cdc3;border-bottom:1px solid #d3cdc3">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5d5d5b">02</div>
-        <div style="margin-top:12px;font-size:22px;font-weight:600">상업 · 매장</div>
-        <div style="margin-top:10px;font-size:15px;line-height:1.8;color:#5d5d5b">카페, 음식점, 리테일. 운영 동선을 먼저 잡습니다.</div>
-      </a>
-      <a href="#project" data-go="project" data-reveal style="display:block;padding:28px 22px 32px;border-right:1px solid #d3cdc3;border-bottom:1px solid #d3cdc3">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5d5d5b">03</div>
-        <div style="margin-top:12px;font-size:22px;font-weight:600">주거 · 아파트</div>
-        <div style="margin-top:10px;font-size:15px;line-height:1.8;color:#5d5d5b">살면서 쓰는 순서대로 수납과 마감을 정리합니다.</div>
-      </a>
-      <a href="https://www.workboxmg.com" target="_blank" rel="noopener" data-reveal style="display:block;padding:28px 22px 32px;border-right:1px solid #d3cdc3;border-bottom:1px solid #d3cdc3">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#5d5d5b">04</div>
-        <div style="margin-top:12px;font-size:22px;font-weight:600">공유오피스</div>
-        <div style="margin-top:10px;font-size:15px;line-height:1.8;color:#5d5d5b">워크박스에서 주소지부터 개인 사무실까지 이어집니다.</div>
-      </a>
-    </div>
-  </section>
-
-  <section class="pad wrap" style="padding-bottom:130px">
-    <div class="cols" data-reveal style="display:grid;grid-template-columns:1fr 1fr;border:1px solid #171717">
-      <div style="padding:44px 40px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">WORKBOX <span style="font-family:Pretendard,sans-serif;letter-spacing:normal;font-size:13px">— 마곡 공유오피스</span></div>
-        <p style="margin:20px 0 0;font-size:20px;line-height:1.8;font-weight:500">아직 공간을 얻기 전이라면, 사업자등록 주소부터 좌석과 개인 사무실까지 워크박스에서 먼저 시작할 수 있습니다.</p>
-        <a href="https://www.workboxmg.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:16px;border-bottom:1px solid #171717;padding-bottom:6px">workboxmg.com <span>↗</span></a>
-      </div>
-      <div class="mono" style="position:relative;border-left:1px solid #171717;min-height:260px">
-        <div class="grid-paper" style="position:absolute;inset:0"></div>
-        <img src="images/workbox.jpg" alt="워크박스 마곡 공유오피스" loading="lazy" onerror="this.style.display='none'" style="position:absolute;inset:0">
-      </div>
-    </div>
-  </section>
-
-  <section class="pad wrap" style="padding-bottom:130px;margin-top:-90px">
-    <div class="cols" data-reveal style="display:grid;grid-template-columns:1fr 1fr;border:1px solid #171717">
-      <div style="padding:44px 40px">
-        <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">VIETOK <span style="font-family:Pretendard,sans-serif;letter-spacing:normal;font-size:13px;display:inline-block">— 한국어·베트남어 업무 협업 플랫폼</span></div>
-        <p style="margin:20px 0 0;font-size:20px;line-height:1.8;font-weight:500">베트남 현장과 한국 본사가 각자의 언어로 말해도 바로 통합니다. 채팅부터 결재·보고까지 한국어와 베트남어를 자동으로 이어줍니다.</p>
-        <a href="https://vietokcorp.com" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;margin-top:28px;font-size:16px;border-bottom:1px solid #171717;padding-bottom:6px">vietokcorp.com <span>↗</span></a>
-      </div>
-      <a href="https://vietokcorp.com" target="_blank" rel="noopener" aria-label="비에톡 바로가기" style="position:relative;border-left:1px solid #171717;min-height:260px;background:#171717;color:#f2f2f1;display:flex;flex-direction:column;justify-content:space-between;padding:40px">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#b9b9b5">KO ⇄ VI</span>
-        <span style="font-family:'Barlow Condensed',sans-serif;font-weight:400;font-size:clamp(48px,6vw,92px);letter-spacing:.14em;line-height:1">VIETOK</span>
-        <span style="font-size:15px;line-height:1.8;color:#c9c9c5">채팅 · 자동번역 · 전자결재 · 정기보고</span>
-      </a>
-    </div>
-  </section>
-  <section class="pad wrap" style="padding-bottom:130px">
-    <div data-reveal style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:18px 40px;border-top:1px solid #d3cdc3;padding-top:26px">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">WITH</div>
-      <p style="margin:0;flex:1 1 420px;font-size:16px;line-height:1.9;color:#3d3d3b">지음공간이 함께해 온 브랜드입니다. 직접 설계·시공하고 운영에 함께해 온 마곡 공유오피스 <a href="https://www.workboxmg.com" target="_blank" rel="noopener" style="border-bottom:1px solid #171717">워크박스</a>, 그리고 한국어·베트남어 업무 협업 플랫폼 <a href="https://vietokcorp.com" target="_blank" rel="noopener" style="border-bottom:1px solid #171717">비에톡(VIETOK)</a>.</p>
-    </div>
-  </section>
-</div>
-
-<!-- ================= PROJECT ================= -->
-<div data-page="project" hidden>
-  <section class="pad wrap" style="padding-top:170px;padding-bottom:120px">
-    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">PROJECT</div>
-    <h2 style="margin:14px 0 0;font-weight:600;font-size:clamp(30px,3.6vw,54px)">지음이 지은 공간</h2>
-    <p style="margin:18px 0 0;font-size:17px;line-height:1.9;color:#3d3d3b">현장 이름을 누르면 인스타그램 @jiumspace 게시물이 새 탭으로 열립니다.</p>
-    <div id="projectList" style="margin-top:66px;border-top:1px solid #171717"></div>
-  </section>
-</div>
-
-<!-- ================= PROCESS ================= -->
-<div data-page="process" hidden>
-  <section style="background:#171717;color:#f2f2f1;padding-top:170px">
-    <div class="pad wrap">
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#b9b9b5">PROCESS</div>
-      <p style="margin:24px 0 0;font-weight:500;font-size:clamp(22px,2.4vw,38px);line-height:1.6;max-width:18em">상담부터 3D 도면, 하자 보수까지 지음에서 처음부터 끝까지 같은 담당으로 진행합니다.</p>
-    </div>
-    <div class="mono" style="position:relative;margin-top:80px;height:56vh;min-height:360px">
-      <div class="grid-paper" style="position:absolute;inset:0"></div>
-      <img src="images/process.jpg" alt="시공 현장" loading="lazy" onerror="this.style.display='none'" style="position:absolute;inset:0">
-    </div>
-  </section>
-  <section class="pad wrap" id="stepList" style="padding-top:100px;padding-bottom:130px"></section>
-</div>
-
-<!-- ================= CONTACT ================= -->
-<div data-page="contact" hidden>
-  <section class="pad wrap cols" style="padding-top:170px;padding-bottom:40px;display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:start">
-    <div>
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:#5d5d5b">CONTACT</div>
-      <h2 style="margin:14px 0 0;font-weight:600;font-size:clamp(28px,3.2vw,48px)">견적 문의</h2>
-      <p style="margin:24px 0 0;font-size:17px;line-height:2;color:#3d3d3b;max-width:26em">공간 종류와 평수, 사용 예정일만 알려주시면 확인 후 연락드립니다. <span id="seasonLine"></span></p>
-      <div style="margin-top:56px;display:grid;gap:24px;font-size:17px;line-height:1.8">
-        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#5d5d5b;margin-bottom:5px">OFFICE</div>서울시 강서구 마곡중앙1로 10<br>한일노벨리아타워 801호</div>
-        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#5d5d5b;margin-bottom:5px">TEL</div><a href="tel:0220880195">02-2088-0195</a> · <a href="tel:01083341754">010-8334-1754</a></div>
-        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#5d5d5b;margin-bottom:5px">FAX</div>02-2088-1096</div>
-        <div><div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#5d5d5b;margin-bottom:5px">MAIL</div><a href="mailto:jiumid@naver.com">jiumid@naver.com</a></div>
-      </div>
-    </div>
-    <div style="border:1px solid #171717;padding:36px 32px">
-      <div style="display:grid;gap:20px">
-        <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">성함</span><input id="f-name" placeholder="홍길동" style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717"></label>
-        <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">연락처</span><input id="f-tel" placeholder="010-0000-0000" style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717"></label>
-        <div class="cols" style="display:grid;grid-template-columns:1fr 1fr;gap:20px">
-          <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">공간 종류</span><input id="f-type" placeholder="사무실 / 매장 / 집" style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717"></label>
-          <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">평수</span><input id="f-size" placeholder="30평" style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717"></label>
-        </div>
-        <label style="display:block"><span style="display:block;font-size:15px;color:#3d3d3b;margin-bottom:8px">문의 내용</span><textarea id="f-msg" rows="5" placeholder="현재 상태와 원하시는 분위기를 적어주세요." style="width:100%;font-size:17px;padding:13px 14px;border:1px solid #d3cdc3;background:#fff;color:#171717;resize:vertical"></textarea></label>
-        <button id="sendBtn" style="width:100%;padding:17px;border:1px solid #171717;background:#171717;color:#f2f2f1;cursor:pointer;font-size:17px;font-weight:500">문의 보내기</button>
-        <a href="https://ig.me/m/jiumspace" target="_blank" rel="noopener" style="display:block;margin-top:10px;width:100%;padding:16px;border:1px solid #171717;text-align:center;font-size:17px;font-weight:500">인스타그램 DM으로 문의하기</a>
-        <p style="margin:10px 0 0;font-size:13px;color:#5d5d5b">휴대폰에서는 문자로, PC에서는 메일로 접수됩니다.</p>
-      </div>
-    </div>
-  </section>
-</div>
-
-<section class="pad" style="padding-top:130px;padding-bottom:120px;text-align:center;border-top:1px solid #d3cdc3">
-  <a href="#contact" data-go="contact" style="display:inline-block;font-family:'Barlow Condensed',sans-serif;font-weight:400;font-size:clamp(40px,7.5vw,120px);line-height:1;border-bottom:1px solid #171717;padding-bottom:14px">Let's Work Together</a>
-  <div style="margin-top:32px;font-size:18px;color:#3d3d3b">02-2088-0195 · jiumid@naver.com</div>
+  </div>
+  <a class="scrollcue" href="#about" aria-label="아래로 스크롤"><span class="mouse"></span><span class="chev"></span><small>SCROLL</small></a>
 </section>
 
-<footer class="pad" style="background:#171717;color:#c9c9c5;padding-top:64px;padding-bottom:64px">
-  <div class="wrap cols" style="display:grid;grid-template-columns:1.2fr 1fr 1fr 1fr;gap:36px;font-size:15.5px;line-height:2">
+<section class="pad wrap" id="about" style="padding-top:130px">
+  <div class="eyebrow" data-reveal>지음공간</div>
+  <p data-reveal style="margin:28px 0 0;font-weight:500;font-size:clamp(23px,2.7vw,42px);line-height:1.6;max-width:20em">'지음'은 '짓다'에서 온 이름입니다. 상담에서 만난 사람이 설계하고, 현장을 지키고, 하자 보수까지 맡습니다. 도면에서 약속한 것이 현장에 그대로 남도록.</p>
+</section>
+
+<section class="pad wrap cols sec" style="padding-top:70px;display:grid;grid-template-columns:.9fr 1.1fr;gap:66px;align-items:end">
+  <div class="mono" data-reveal style="position:relative;aspect-ratio:3/4;border:1px solid #171717;overflow:hidden">
+    <div class="grid-paper fill"></div>
+    <img class="fill" src="/images/about.jpg" alt="지음공간 시공 현장" loading="lazy" width="900" height="1200">
+  </div>
+  <div data-reveal>
+    <div class="stats">
+      <div><b>183</b><span>누적 시공 실적</span></div>
+      <div><b>2015</b><span>설립 연도</span></div>
+      <div><b>1<small>년</small></b><span>무상 하자 보수</span></div>
+      <div><b>48<small>h</small></b><span>하자 접수 후 방문</span></div>
+    </div>
+    <p class="body-t" style="margin:44px 0 0;max-width:31em">설계와 시공을 한 팀이 맡습니다. 대표가 상담과 설계, 견적, 현장 관리, 사후관리까지 직접 챙기고, 계약한 담당자가 공사 중간에 바뀌지 않습니다. 견적은 공정별로 나눠 드리고, 추가 비용이 생기는 기준도 미리 문서로 남깁니다.</p>
+    <div class="keyline"><span>사무실</span><span>공유오피스</span><span>상업공간</span><span>주거</span><span>강서·마곡 중심 · 서울·수도권</span></div>
+    <div style="margin-top:36px;display:flex;flex-wrap:wrap;gap:12px">
+      <a class="btn dark" href="/contact">견적 상담 신청</a>
+      <a class="btn ghost" href="/about">대표 소개 보기 →</a>
+    </div>
+  </div>
+</section>
+
+<section class="pad wrap sec">
+  <div style="display:flex;flex-wrap:wrap;align-items:baseline;justify-content:space-between;gap:16px;border-bottom:1px solid #171717;padding-bottom:16px">
+    <h2 style="margin:0;font-weight:600;font-size:clamp(28px,3.2vw,48px)">대표 프로젝트</h2>
+    <a class="textlink" href="/projects/">전체 16개 프로젝트 보기 →</a>
+  </div>
+  <div class="pgrid" style="margin-top:44px">
+    <a class="pcard" href="/projects/workbox-magok" data-reveal data-py="150.0" data-lo="" data-hi="">
+  <div class="ph"><img class="fill" src="/images/p/workbox-magok-03-s.webp" srcset="/images/p/workbox-magok-03-s.webp 760w, /images/p/workbox-magok-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="워크박스 마곡점 공유오피스 인테리어" loading="lazy" decoding="async"></div>
+  <div class="nm"><b>워크박스 마곡점</b><span>공유오피스</span></div>
+  <div class="mt">강서구 마곡 · 공유오피스 · 150평</div>
+</a><a class="pcard" href="/projects/osol-plant-cafe" data-reveal data-py="30.0" data-lo="" data-hi="">
+  <div class="ph"><img class="fill" src="/images/p/osol-plant-cafe-02-s.webp" srcset="/images/p/osol-plant-cafe-02-s.webp 760w, /images/p/osol-plant-cafe-02.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="오솔식물카페 카페 인테리어" loading="lazy" decoding="async"></div>
+  <div class="nm"><b>오솔식물카페</b><span>상업공간</span></div>
+  <div class="mt">강서구 발산동 · 카페 · 30평</div>
+</a><a class="pcard" href="/projects/cs-magok" data-reveal data-py="40.0" data-lo="" data-hi="">
+  <div class="ph"><img class="fill" src="/images/p/cs-magok-01-s.webp" srcset="/images/p/cs-magok-01-s.webp 760w, /images/p/cs-magok-01.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="CS쉐어링 본사 사무실 (CS 전문 텔레마케팅) 인테리어" loading="lazy" decoding="async"></div>
+  <div class="nm"><b>CS쉐어링 본사</b><span>사무실</span></div>
+  <div class="mt">강서구 마곡 · 사무실 (CS 전문 텔레마케팅) · 40평</div>
+</a><a class="pcard" href="/projects/bangi-pyeonbaek" data-reveal data-py="60.0" data-lo="" data-hi="">
+  <div class="ph"><img class="fill" src="/images/p/bangi-pyeonbaek-03-s.webp" srcset="/images/p/bangi-pyeonbaek-03-s.webp 760w, /images/p/bangi-pyeonbaek-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="방이편백 음식점 인테리어" loading="lazy" decoding="async"></div>
+  <div class="nm"><b>방이편백</b><span>상업공간</span></div>
+  <div class="mt">서초구 서초동 · 음식점 · 60평</div>
+</a><a class="pcard" href="/projects/castle-famille" data-reveal data-py="34.0" data-lo="" data-hi="">
+  <div class="ph"><img class="fill" src="/images/p/castle-famille-03-s.webp" srcset="/images/p/castle-famille-03-s.webp 760w, /images/p/castle-famille-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="캐슬앤파밀리에 아파트 인테리어" loading="lazy" decoding="async"></div>
+  <div class="nm"><b>캐슬앤파밀리에</b><span>주거공간</span></div>
+  <div class="mt">김포시 고촌읍 · 아파트 · 34평형</div>
+</a><a class="pcard" href="/projects/nakjo-yeonnam" data-reveal data-py="24.0" data-lo="" data-hi="">
+  <div class="ph"><img class="fill" src="/images/p/nakjo-yeonnam-03-s.webp" srcset="/images/p/nakjo-yeonnam-03-s.webp 760w, /images/p/nakjo-yeonnam-03.webp 1800w" sizes="(max-width:900px) 100vw, 33vw" alt="낙조연남 루프탑 카페 인테리어" loading="lazy" decoding="async"></div>
+  <div class="nm"><b>낙조연남</b><span>상업공간</span></div>
+  <div class="mt">마포구 연남동 · 루프탑 카페 · 24평</div>
+</a>
+  </div>
+</section>
+
+<section class="pad wrap sec">
+  <h2 class="eyebrow" style="margin:0 0 30px;font-weight:400" data-reveal>분야</h2>
+  <div class="fields"><a href="/projects/office" data-cat="office" data-reveal>
+        <div class="n">01</div><div class="t">사무실</div><div class="d">업무 동선과 회의실, 전기·통신·조명 계획까지 함께 설계합니다.</div><div class="c">사례 5곳 보기 →</div></a><a href="/projects/shared-office" data-cat="shared" data-reveal>
+        <div class="n">02</div><div class="t">공유오피스</div><div class="d">직접 설계·시공하고 운영에 참여해 온 경험으로 만듭니다.</div><div class="c">사례 2곳 보기 →</div></a><a href="/projects/commercial" data-cat="commercial" data-reveal>
+        <div class="n">03</div><div class="t">상업공간</div><div class="d">카페, 음식점, 매장. 운영 동선과 브랜드의 얼굴을 먼저 잡습니다.</div><div class="c">사례 7곳 보기 →</div></a><a href="/projects/residential" data-cat="residential" data-reveal>
+        <div class="n">04</div><div class="t">주거공간</div><div class="d">살면서 쓰는 순서대로 수납과 마감을 정리합니다.</div><div class="c">사례 2곳 보기 →</div></a></div>
+</section>
+
+<section class="pad wrap sec">
+  <div class="wbox" data-reveal>
+    <div class="txt">
+      <div class="eyebrow">WORKBOX × JIUMSPACE</div>
+      <h2>워크박스는 지음공간이 만들고<br>6년 이상 함께 운영해 온 공간입니다.</h2>
+      <p class="body-t" style="margin:20px 0 0">마곡 공유오피스 워크박스는 지음공간이 기획부터 설계, 시공까지 맡았고, 문을 연 뒤에도 6년 이상 운영을 함께 해 왔습니다. 수백 개 입주사가 매일 쓰는 공간에서 동선, 소음, 냉난방, 유지관리 비용을 직접 겪었고, 그 경험을 다른 고객의 사무실 설계에 그대로 반영합니다.</p>
+      <ul>
+        <li>좌석과 회의실 구성</li><li>방음과 소음 관리</li>
+        <li>전기·통신 계획</li><li>냉난방과 조명</li>
+        <li>유지관리와 내구성</li><li>운영하며 찾은 개선점</li>
+      </ul>
+      <div style="margin-top:30px;display:flex;flex-wrap:wrap;gap:18px 26px;align-items:center">
+        <a class="textlink" href="/projects/workbox-magok">워크박스 마곡점 시공 사례 →</a>
+        <a href="https://www.workboxmg.com" target="_blank" rel="noopener" style="font-size:14px;color:#5d5d5b">workboxmg.com ↗</a>
+      </div>
+    </div>
+    <div class="ph natural"><img class="fill" src="/images/p/workbox-magok-03-s.webp" srcset="/images/p/workbox-magok-03-s.webp 760w, /images/p/workbox-magok-03.webp 1800w" sizes="(max-width:900px) 100vw, 45vw" alt="워크박스 마곡점 라운지" loading="lazy" decoding="async"></div>
+  </div>
+</section>
+</main>
+<section class="pad endcta">
+  <div class="eyebrow">CONTACT</div>
+  <p class="body-t" style="margin:18px auto 30px;max-width:30em">아직 구체적인 계획이 없어도 괜찮습니다. 현재 공간과 예산에 맞춰 가능한 공사 범위부터 안내해 드립니다.</p>
+  <a class="big" href="/contact">견적 상담 신청하기</a>
+  <div style="margin-top:30px;font-size:18px;color:#3d3d3b"><a href="tel:0220880195">02-2088-0195</a> · jiumid@naver.com</div>
+</section>
+<footer class="pad">
+  <div class="wrap fg">
     <div>
-      <div style="font-family:'Barlow Condensed',sans-serif;font-size:20px;letter-spacing:.26em;color:#f2f2f1">JIUMSPACE</div>
-      <div style="margin-top:12px">지음공간</div>
-      <div>대표 김인수</div>
+      <div class="cond" style="font-size:20px;letter-spacing:.26em;color:#f2f2f1">JIUMSPACE</div>
+      <div style="margin-top:12px">지음공간 · 대표 김인수</div>
+      <div>설계·시공 · 2015년부터</div>
     </div>
     <div>
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#8f8f8c">OFFICE</div>
+      <div class="h">주소</div>
       <div>서울시 강서구 마곡중앙1로 10</div>
       <div>한일노벨리아타워 801호</div>
+      <a href="https://map.naver.com/p/search/서울시 강서구 마곡중앙1로 10" target="_blank" rel="noopener" style="font-size:14px;border-bottom:1px solid #5d5d5b">지도 보기 ↗</a>
     </div>
     <div>
-      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#8f8f8c">CONTACT</div>
-      <div>T. 02-2088-0195</div>
-      <div>M. 010-8334-1754</div>
+      <div class="h">연락처</div>
+      <div>T. <a href="tel:0220880195">02-2088-0195</a></div>
+      <div>M. <a href="tel:01083341754">010-8334-1754</a></div>
       <div>F. 02-2088-1096</div>
       <div>jiumid@naver.com</div>
     </div>
-    <div style="display:flex;flex-direction:column;align-items:flex-start;gap:3px;font-family:'Barlow Condensed',sans-serif;letter-spacing:.16em;text-transform:uppercase;font-size:15px;color:#f2f2f1">
-      <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener">Instagram @jiumspace</a>
-      <a href="https://www.workboxmg.com" target="_blank" rel="noopener">Workbox</a>
-      <a href="https://vietokcorp.com" target="_blank" rel="noopener">Vietok</a>
+    <div>
+      <div class="h">채널</div>
+      <a href="https://www.instagram.com/jiumspace/" target="_blank" rel="noopener" style="color:#f2f2f1">Instagram @jiumspace</a>
+      <div class="h" style="margin-top:18px">관계 브랜드</div>
+      <div class="family">
+        <a href="https://www.workboxmg.com" target="_blank" rel="noopener">워크박스 · 마곡 공유오피스 ↗</a>
+        <a href="https://vietokcorp.com" target="_blank" rel="noopener">비에톡 · 한국어·베트남어 업무 협업 플랫폼 ↗</a>
+      </div>
     </div>
   </div>
-  <div class="wrap" style="margin-top:44px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:#8f8f8c">
-    <span>© JIUMSPACE</span>
-    <span style="font-family:Pretendard,sans-serif;letter-spacing:normal;font-size:13px">상호 지음인테리어디자인 · 대표 김인수 · 사업자등록번호 359-66-00077</span>
+  <div class="wrap" style="margin-top:44px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;font-size:13px;color:#8f8f8c">
+    <span>상호 지음인테리어디자인 · 대표 김인수 · 사업자등록번호 359-66-00077</span>
+    <span><a href="/privacy">개인정보처리방침</a> · © JIUMSPACE</span>
   </div>
 </footer>
-
-<!-- 모바일 하단 고정 바 -->
-<div class="mobile-bar" style="position:fixed;left:0;right:0;bottom:0;z-index:60;grid-template-columns:1fr 1fr 1.2fr;background:#171717;color:#f2f2f1;border-top:1px solid #3d3d3b">
-  <a href="tel:0220880195" style="padding:18px 0;text-align:center;font-size:16px;border-right:1px solid #3d3d3b">전화</a>
-  <a href="sms:01083341754" style="padding:18px 0;text-align:center;font-size:16px;border-right:1px solid #3d3d3b">문자</a>
-  <a href="#contact" data-go="contact" style="padding:18px 0;text-align:center;font-size:16px;font-weight:600;background:#ebe7e0;color:#171717">견적 문의</a>
+<div class="mobile-bar" role="navigation" aria-label="빠른 연락">
+  <a href="tel:0220880195">전화</a>
+  <a href="sms:01083341754">문자</a>
+  <a href="/contact">견적 문의</a>
 </div>
-
-<script>
-/* =========================================================
-   여기만 고치면 사진과 목록이 바뀝니다
-   ---------------------------------------------------------
-   HERO  : 첫 화면에서 넘어가는 대표 사진 4장
-     file   → images 폴더의 파일명 (PC용, 세로 2:3 권장)
-     fileM  → 휴대폰용 파일명 (가로 3:2 권장). 없으면 PC용을 씁니다
-     accent → 살릴 포인트 색: wood(우드) / green(녹색) / glow(간접등) / woodgreen / none
-   PROJECTS : 프로젝트 목록과 가로 스크롤 카드 (사진은 가로 4:3 권장)
-   ========================================================= */
-const HERO = [
-  { name:'오솔식물카페',     file:'main-osol.jpg', accent:'green' },
-  { name:'방이편백',         file:'main-bangi.jpg', accent:'wood' },
-  { name:'견살롱',           file:'main-gyeon.jpg', accent:'wood' },
-  { name:'낙조연남',         file:'main-nakjo.jpg', accent:'glow' }
-];
-
-/* url: 현장별 인스타그램 게시물 주소. 아직 게시 전이면 '' 로 두면 계정 첫 화면으로 연결됩니다.
-   cat: 오피스 / 상업 / 주거 */
-const IG = 'https://www.instagram.com/jiumspace/';
-const PROJECTS = [
-  { name:'워크박스 마곡점',   meta:'강서구 마곡 · 공유오피스 · 150평',     cat:'오피스', file:'work-03.jpg', url:'https://www.instagram.com/p/DhFVbrbj2Qf/' },
-  { name:'CS쉐어링 홍대점',   meta:'마포구 홍대역 · 사무실 · 150평',        cat:'오피스', file:'work-01.jpg', url:'https://www.instagram.com/p/DhFUwOmD8zM/' },
-  { name:'CS쉐어링 본사',     meta:'강서구 마곡 · 사무실 · 40평',           cat:'오피스', file:'work-02.jpg', url:'https://www.instagram.com/p/DhFVVvuj5mZ/' },
-  { name:'워크박스 운서점',   meta:'영종도 운서동 · 공유오피스 · 130평',    cat:'오피스', file:'work-04.jpg', url:'https://www.instagram.com/p/DhCA2b1pQc1/' },
-  { name:'일산심리상담센터',  meta:'고양시 일산구 마두동 · 상담센터 · 25평', cat:'오피스', file:'work-08.jpg', url:'https://www.instagram.com/p/DhFUO8uD24P/' },
-  { name:'방이편백',          meta:'서초구 서초동 · 요식업 · 60평',         cat:'상업',   file:'work-10.jpg', url:'https://www.instagram.com/p/DhCsa5cEXOs/' },
-  { name:'낙조연남',          meta:'마포구 연남동 · 상업공간 · 24평',       cat:'상업',   file:'work-07.jpg', url:'https://www.instagram.com/p/DhFVuIVDAJf/' },
-  { name:'오솔식물카페',      meta:'강서구 발산동 · 카페 · 30평',           cat:'상업',   file:'work-11.jpg', url:'https://www.instagram.com/p/DhFU8hbDwuE/' },
-  { name:'저스트라운지바',    meta:'강북구 수유동 · 라운지바 · 42평',       cat:'상업',   file:'work-12.jpg', url:'https://www.instagram.com/p/DhFE62VDLpL/' },
-  { name:'견살롱',            meta:'마포구 이대앞 · 애견미용 · 10평',       cat:'상업',   file:'work-05.jpg', url:'https://www.instagram.com/p/DhFUi2Yj0jM/' },
-  { name:'캐슬앤파밀리에',    meta:'김포 고촌 · 아파트 · 34평형',           cat:'주거',   file:'work-06.jpg', url:'https://www.instagram.com/p/DhFU2Rrj-ql/' },
-  { name:'이편한세상',        meta:'양천구 신정동 · 아파트 · 34평형',       cat:'주거',   file:'work-09.jpg', url:'https://www.instagram.com/p/DhFVDM2DyVj/' }
-];
-
-const STEPS = [
-  ['01','상담 · 현장 실측','CONSULTING','예산과 사용 인원, 일하는 방식을 먼저 듣고 현장을 실측합니다. 가능한 범위와 어려운 범위를 이 단계에서 분명히 말씀드립니다.'],
-  ['02','설계 · 3D 검토','DESIGN','평면과 함께 3D 이미지를 만들어 마감재와 조명, 가구 배치를 미리 확인합니다.'],
-  ['03','견적 · 계약','ESTIMATE','자재와 공정별로 항목을 나눠 제시합니다. 추가 비용이 생기는 경우와 기준을 문서로 남깁니다.'],
-  ['04','시공 · 공정 관리','CONSTRUCTION','공정별 진행 상황을 사진과 함께 공유합니다. 담당자가 바뀌지 않습니다.'],
-  ['05','검수 · 하자 보수','AFTER SERVICE','입주 전 함께 검수하고 보완 목록을 정리합니다. 1년 무상 보수, 접수 후 48시간 안에 방문합니다.']
-];
-
-/* 계절 문장 — 접속한 달에 따라 조용히 바뀝니다 */
-const SEASON = [
-  '겨울에는 창가 결로와 난방 동선까지 함께 살펴드립니다.',
-  '봄에는 환기 경로와 채광을 먼저 확인합니다.',
-  '여름에는 냉방과 환기 경로까지 함께 점검해드립니다.',
-  '가을에는 조명 색온도와 마감 상태를 다시 살펴드립니다.'
-];
-
-/* ---------- 첫 화면 슬라이더 ---------- */
-const PT = { wood:'ptWood', green:'ptGreen', glow:'ptGlow', woodgreen:'ptWoodGreen' };
-const layers = document.getElementById('heroLayers');
-const tabs = document.getElementById('heroTabs');
-let idx = 0;
-
-HERO.forEach((h, n) => {
-  const wrap = document.createElement('div');
-  wrap.className = PT[h.accent] ? 'pt' : 'mono';
-  wrap.style.cssText = 'position:absolute;inset:0;transition:opacity 1.1s ease;opacity:' + (n ? 0 : 1) + ';z-index:' + (n ? 1 : 2) +
-    (PT[h.accent] ? ';filter:url(#' + PT[h.accent] + ')' : '');
-  const d = document.createElement('img');
-  d.className = 'hero-desktop'; d.src = 'images/' + h.file; d.alt = h.name;
-  d.style.cssText = 'position:absolute;inset:0'; d.onerror = () => d.style.display = 'none';
-  const m = document.createElement('img');
-  m.className = 'hero-mobile'; m.src = 'images/' + (h.fileM || h.file); m.alt = h.name;
-  m.style.cssText = 'position:absolute;inset:0';
-  m.onerror = () => { if (m.src.indexOf(h.file) < 0) { m.src = 'images/' + h.file; } else { m.style.display = 'none'; } };
-  wrap.append(d, m);
-  layers.appendChild(wrap);
-
-  const b = document.createElement('button');
-  b.textContent = h.name;
-  b.style.cssText = "background:none;border:0;padding:0;cursor:pointer;font-family:Pretendard,sans-serif;font-size:15px;transition:color .35s";
-  b.onclick = () => show(n);
-  tabs.appendChild(b);
-});
-document.getElementById('heroTotal').textContent = String(HERO.length).padStart(2, '0');
-
-function show(n) {
-  idx = n;
-  [...layers.children].forEach((el, i) => { el.style.opacity = i === n ? 1 : 0; el.style.zIndex = i === n ? 2 : 1; });
-  [...tabs.children].forEach((el, i) => { el.style.color = i === n ? '#f7f7f6' : '#a8a8a4'; });
-  document.getElementById('heroNow').textContent = String(n + 1).padStart(2, '0');
-}
-show(0);
-setInterval(() => { if (!document.querySelector('[data-page="home"]').hidden) show((idx + 1) % HERO.length); }, 5200);
-
-/* ---------- 프로젝트 카드 · 목록 ---------- */
-const rail = document.getElementById('rail');
-const list = document.getElementById('projectList');
-PROJECTS.forEach((p, n) => {
-  const card = document.createElement('a');
-  card.href = p.url || IG; card.target = '_blank'; card.rel = 'noopener';
-  card.style.cssText = 'flex:0 0 clamp(280px,30vw,420px);display:block';
-  card.innerHTML =
-    '<div class="mono" style="position:relative;aspect-ratio:4/3;border:1px solid #171717;overflow:hidden">' +
-      '<div class="grid-paper" style="position:absolute;inset:0"></div>' +
-      '<img src="images/' + p.file + '" alt="' + p.name + '" loading="lazy" style="position:absolute;inset:0" onerror="this.style.display=\'none\'">' +
-    '</div>' +
-    '<div style="display:flex;align-items:baseline;justify-content:space-between;margin-top:15px">' +
-      '<span style="font-size:19px;font-weight:500">' + p.name + '</span>' +
-      '<span style="font-size:13px;color:#5d5d5b">' + p.cat + '</span>' +
-    '</div>' +
-    '<div style="margin-top:5px;font-size:15px;color:#5d5d5b">' + p.meta + '</div>';
-  rail.appendChild(card);
-
-  const row = document.createElement('a');
-  row.href = p.url || IG; row.target = '_blank'; row.rel = 'noopener';
-  row.className = 'prow';
-  row.style.cssText = 'display:grid;grid-template-columns:64px 1fr 200px 90px;align-items:center;gap:20px;padding:32px 4px;border-bottom:1px solid #d3cdc3';
-  row.innerHTML =
-    '<span style="font-family:\'IBM Plex Mono\',monospace;font-size:12px;color:#5d5d5b">' + String(n + 1).padStart(2, '0') + '</span>' +
-    '<span style="font-size:clamp(22px,2.6vw,38px);font-weight:500">' + p.name + '</span>' +
-    '<span style="font-size:16px;color:#5d5d5b">' + p.meta + '</span>' +
-    '<span class="pyear" style="font-size:15px;color:#5d5d5b;text-align:right">' + p.cat + '</span>';
-  list.appendChild(row);
-});
-
-/* 마우스 휠로도 가로 스크롤 */
-rail.addEventListener('wheel', e => {
-  if (Math.abs(e.deltaY) > Math.abs(e.deltaX)) { rail.scrollLeft += e.deltaY; e.preventDefault(); }
-}, { passive: false });
-
-/* ---------- 진행 과정 ---------- */
-document.getElementById('stepList').innerHTML = STEPS.map(s =>
-  '<div class="cols" data-reveal style="display:grid;grid-template-columns:96px 1fr 1.3fr;gap:36px;align-items:start;padding:38px 0;border-top:1px solid #d3cdc3">' +
-    '<span style="font-family:\'IBM Plex Mono\',monospace;font-size:13px;color:#5d5d5b">' + s[0] + '</span>' +
-    '<div><div style="font-size:clamp(21px,2.1vw,30px);font-weight:600">' + s[1] + '</div>' +
-    '<div style="margin-top:8px;font-family:\'IBM Plex Mono\',monospace;font-size:12px;letter-spacing:.14em;color:#5d5d5b">' + s[2] + '</div></div>' +
-    '<p style="margin:0;font-size:17px;line-height:2;color:#3d3d3b">' + s[3] + '</p>' +
-  '</div>').join('');
-
-document.getElementById('seasonLine').textContent = SEASON[Math.floor(((new Date().getMonth() + 1) % 12) / 3)];
-
-/* ---------- 페이지 전환 ---------- */
-const nav = document.getElementById('nav');
-function go(page) {
-  document.querySelectorAll('[data-page]').forEach(el => el.hidden = el.dataset.page !== page);
-  document.querySelectorAll('[data-navlink]').forEach(a => {
-    a.style.borderBottom = '1px solid ' + (a.dataset.navlink === page ? 'currentColor' : 'transparent');
-    a.style.paddingBottom = '3px';
-  });
-  nav.classList.toggle('onlight', page === 'project' || page === 'contact');
-  window.scrollTo(0, 0);
-  if (location.hash !== '#' + page) history.replaceState(null, '', '#' + page);
-}
-document.addEventListener('click', e => {
-  const a = e.target.closest('[data-go]');
-  if (!a) return;
-  e.preventDefault();
-  go(a.dataset.go);
-});
-window.addEventListener('scroll', () => nav.classList.toggle('solid', window.scrollY > 40), { passive: true });
-go(['project', 'process', 'contact'].includes(location.hash.slice(1)) ? location.hash.slice(1) : 'home');
-
-/* ---------- 문의 폼 (휴대폰: 문자 / PC: 메일) ---------- */
-document.getElementById('sendBtn').addEventListener('click', () => {
-  const v = id => (document.getElementById(id) || {}).value || '';
-  const body = '성함: ' + v('f-name') + '\n연락처: ' + v('f-tel') + '\n공간 종류: ' + v('f-type') + '\n평수: ' + v('f-size') + '\n\n' + v('f-msg');
-  const ua = navigator.userAgent;
-  if (/iPhone|iPad|iPod|Android/i.test(ua)) {
-    const sep = /iPhone|iPad|iPod/i.test(ua) ? '&' : '?';
-    location.href = 'sms:01083341754' + sep + 'body=' + encodeURIComponent('[홈페이지 견적 문의]\n' + body);
-  } else {
-    location.href = 'mailto:jiumid@naver.com?subject=' + encodeURIComponent('[홈페이지] 견적 문의') + '&body=' + encodeURIComponent(body);
-  }
-});
-</script>
-
-<!-- 구글 애널리틱스 — 측정 ID를 넣고 아래 두 줄의 주석을 해제하면 켜집니다
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
--->
-
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"LocalBusiness","name":"지음공간","alternateName":["JIUMSPACE","지음인테리어디자인"],
-"url":"https://www.jiumspace.com/","telephone":"+82-2-2088-0195","email":"jiumid@naver.com","foundingDate":"2015",
-"address":{"@type":"PostalAddress","streetAddress":"마곡중앙1로 10 한일노벨리아타워 801호","addressLocality":"강서구","addressRegion":"서울","addressCountry":"KR"},
-"sameAs":["https://www.instagram.com/jiumspace/"]}
-</script>
+<script src="/assets/site.js?v=20261222" defer></script>
 </body>
 </html>
