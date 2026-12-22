@@ -121,7 +121,7 @@
       plist.querySelectorAll('.pcard').forEach(function (c) {
         var ok = true;
         if (f.py) { var v = parseFloat(c.dataset.py); ok = ok && !isNaN(v) && v > f.py[0] - (f.py[0] ? 0 : 1) && v <= f.py[1]; }
-        if (f.bd) { var lo = parseFloat(c.dataset.lo), hi = parseFloat(c.dataset.hi); ok = ok && !isNaN(lo) && lo <= f.bd[1] && hi >= f.bd[0]; }
+        if (f.bd) { var lo = parseFloat(c.dataset.lo), hi = parseFloat(c.dataset.hi); ok = ok && !isNaN(lo) && lo < f.bd[1] && hi > f.bd[0]; }
         c.hidden = !ok; if (ok) shown++;
       });
       document.getElementById('noMatch').hidden = shown > 0;

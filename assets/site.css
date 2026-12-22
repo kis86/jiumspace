@@ -324,3 +324,5 @@ footer .family a{display:block;font-size:14px;color:#a8a8a4}
 .archlink{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 20px;align-items:baseline;margin-top:70px;padding:26px 0;border-top:1px solid #171717;border-bottom:1px solid #d3cdc3;font-size:18px;font-weight:600}
 @media (max-width:1100px){.agrid{grid-template-columns:repeat(3,1fr)}}
 @media (max-width:900px){.agrid{grid-template-columns:repeat(2,1fr);gap:22px 12px}.acell .nm{font-size:14px}}
+
+.pcard .pr{margin-top:4px;font-size:13.5px;color:#7a756d}
