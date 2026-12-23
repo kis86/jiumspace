@@ -34,7 +34,7 @@
     var layers = hero.querySelectorAll('.layer');
     var tabs = hero.querySelectorAll('.tabs button');
     var now = document.getElementById('heroNow');
-    var idx = 0, timer;
+    var idx = 0, timer, shown = false;
     var show = function (n) {
       idx = n;
       layers.forEach(function (el, i) {
@@ -44,6 +44,9 @@
       });
       tabs.forEach(function (b, i) { b.classList.toggle('on', i === n); b.setAttribute('aria-pressed', i === n); });
       if (now) now.textContent = String(n + 1).padStart(2, '0');
+      var hp = document.getElementById('hplus');
+      if (hp && shown) { hp.classList.remove('go'); void hp.offsetWidth; hp.classList.add('go'); }
+      shown = true;
       var next = layers[(n + 1) % layers.length];
       if (next) next.querySelectorAll('img[data-src]').forEach(function (im) { im.src = im.dataset.src; im.removeAttribute('data-src'); });
     };
@@ -263,4 +266,64 @@
       setStatus('fail', msg + '<br>입력하신 내용은 그대로 남아 있습니다. 다시 시도하시거나 <a href="tel:0220880195" style="text-decoration:underline">02-2088-0195</a>로 연락 주세요.');
     });
   });
+})();
+
+/* ---------- 오른쪽 아래 12겹 형상 → 회사 소개 ---------- */
+(function () {
+  var nav = document.querySelector('nav .logo');
+  var about = null;
+  if (nav) about = nav.getAttribute('href').replace(/index\.html$|\/$/, function (m) { return m === '/' ? '/about' : 'about.html'; });
+  var a = document.createElement('a');
+  a.className = 'badge'; a.href = about || 'about.html';
+  a.setAttribute('aria-label', '회사 소개 보기');
+  var g = '', w = '';
+  for (var i = 0; i < 12; i++) {
+    var pl = '<polygon class="pl' + (i >= 9 ? ' gr' : '') + '" style="--i:' + i + '" points="60,80 92,96 60,112 28,96"/>';
+    if (i >= 9) g += pl; else w += pl;
+  }
+  /* 회색 선은 배경색을 뒤집어 보여(어두운 사진 위엔 밝게, 밝은 바탕엔 어둡게), 초록 선은 그대로 */
+  var ln = document.createElement('div');
+  ln.className = 'badge badge-ln'; ln.setAttribute('aria-hidden', 'true');
+  ln.innerHTML = '<svg viewBox="0 0 120 120">' + w + '</svg>';
+  a.innerHTML = '<span class="blab">ABOUT US</span><svg viewBox="0 0 120 120" aria-hidden="true">' + g + '</svg>';
+  document.body.appendChild(ln);
+  document.body.appendChild(a);
+  a.addEventListener('mouseenter', function () { ln.classList.add('hov'); });
+  a.addEventListener('mouseleave', function () { ln.classList.remove('hov'); });
+  document.documentElement.classList.add('has-badge');
+  var hp = document.getElementById('hplus');
+  if (hp) new MutationObserver(function () {
+    if (hp.classList.contains('go')) { a.classList.remove('pop'); void a.offsetWidth; a.classList.add('pop'); }
+  }).observe(hp, { attributes: true, attributeFilter: ['class'] });
+})();
+
+/* ---------- 마우스 커서 대신 + (PC) / 누른 자리에 + (폰) ---------- */
+(function () {
+  var fine = window.matchMedia && matchMedia('(hover:hover) and (pointer:fine)').matches;
+  var c = document.createElement('div');
+  c.className = 'pcur'; c.setAttribute('aria-hidden', 'true'); c.innerHTML = '<i></i><b></b>';
+  document.body.appendChild(c);
+  if (!fine) {
+    document.addEventListener('pointerdown', function (e) {
+      c.style.transform = 'translate(' + e.clientX + 'px,' + e.clientY + 'px)';
+      c.classList.remove('tap'); void c.offsetWidth; c.classList.add('tap');
+    }, { passive: true });
+    return;
+  }
+  document.documentElement.classList.add('pcur-on');
+  var x = -100, y = -100, cx = -100, cy = -100, raf;
+  var loop = function () {
+    cx += (x - cx) * .32; cy += (y - cy) * .32;
+    c.style.transform = 'translate(' + cx + 'px,' + cy + 'px)';
+    raf = (Math.abs(x - cx) + Math.abs(y - cy) > .3) ? requestAnimationFrame(loop) : null;
+  };
+  document.addEventListener('mousemove', function (e) {
+    x = e.clientX; y = e.clientY; c.classList.add('vis');
+    var t = e.target.closest ? e.target : e.target.parentElement;
+    c.classList.toggle('link', !!(t && t.closest('a,button,[role=button],label,.pcard,[data-lb]')));
+    c.classList.toggle('text', !!(t && t.closest('input,textarea,select,[contenteditable]')));
+    if (!raf) raf = requestAnimationFrame(loop);
+  }, { passive: true });
+  document.addEventListener('mouseleave', function () { c.classList.remove('vis'); });
+  document.addEventListener('mousedown', function () { c.classList.remove('down'); void c.offsetWidth; c.classList.add('down'); });
 })();

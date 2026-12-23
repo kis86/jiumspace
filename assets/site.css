@@ -47,7 +47,7 @@ nav.top.light{color:#171717}
 .logo{font-family:'Barlow Condensed',sans-serif;font-size:22px;letter-spacing:.26em;font-weight:500}
 .navlinks{display:flex;align-items:center;gap:30px;font-size:16px}
 .navlinks a.on{border-bottom:1px solid currentColor;padding-bottom:3px}
-.navlinks .ig{font-family:'Barlow Condensed',sans-serif;letter-spacing:.12em;font-size:15px}
+.navlinks .ig,.navlinks .en,.mob-nav .en{font-family:'Barlow Condensed',sans-serif;letter-spacing:.12em;font-size:15px}
 .btn-line{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:1px solid currentColor;padding:10px 18px;font-size:15px;min-height:44px}
 .mob-nav{display:none}
 
@@ -326,3 +326,85 @@ footer .family a{display:block;font-size:14px;color:#a8a8a4}
 @media (max-width:900px){.agrid{grid-template-columns:repeat(2,1fr);gap:22px 12px}.acell .nm{font-size:14px}}
 
 .pcard .pr{margin-top:4px;font-size:13.5px;color:#7a756d}
+
+/* ---------- + 마스코트 (로고 옆) ---------- */
+.logo{display:inline-flex;align-items:center}
+.plus{--pb:#dcdcd8;position:relative;display:inline-block;width:.59em;height:.59em;margin-left:.3em;flex:none;
+  animation:pTw 4.6s cubic-bezier(.3,1.5,.5,1) infinite}
+nav.top:not(.light):not(.solid) .plus{--pb:#8a8a87}
+.plus::before,.plus::after,.plus i{content:"";position:absolute;border-radius:1.5px}
+.plus::before,.plus::after{background:linear-gradient(115deg,currentColor 0 38%,var(--pb) 48%,#fff 50%,var(--pb) 52%,currentColor 62% 100%);
+  background-size:320% 100%;background-position:100% 0;animation:pSh 4.6s ease-in-out infinite}
+.plus::before{left:0;right:0;top:50%;height:27%;transform:translateY(-50%)}
+.plus::before{background-image:linear-gradient(90deg,transparent 50%,var(--pg) 50%),linear-gradient(115deg,currentColor 0 38%,var(--pb) 48%,#fff 50%,var(--pb) 52%,currentColor 62% 100%);background-size:100% 100%,320% 100%;animation-name:pSh2}
+.plus::after{z-index:1}
+:root{--pg:#16C75E}
+@keyframes pSh2{0%,74%{background-position:0 0,100% 0}92%,100%{background-position:0 0,0 0}}
+.plus::after{top:0;bottom:0;left:50%;width:27%;transform:translateX(-50%)}
+.plus i{width:.2em;height:.2em;right:-.32em;top:-.3em;background:currentColor;opacity:0;
+  clip-path:polygon(50% 0,62% 38%,100% 50%,62% 62%,50% 100%,38% 62%,0 50%,38% 38%);animation:pSp 4.6s ease-out infinite}
+@keyframes pTw{0%,76%,100%{transform:none}82%{transform:scale(1.28) rotate(90deg)}88%{transform:scale(.94) rotate(90deg)}94%{transform:rotate(90deg)}}
+@keyframes pSh{0%,74%{background-position:100% 0}92%,100%{background-position:0 0}}
+@keyframes pSp{0%,80%{opacity:0;transform:scale(.2)}86%{opacity:1;transform:scale(1.2) rotate(45deg)}96%,100%{opacity:0;transform:scale(.4) rotate(90deg)}}
+
+/* ---------- 사진 바뀔 때 오른쪽 아래 + ---------- */
+.hero .hplus{position:absolute;z-index:5;right:clamp(18px,3.4vw,56px);bottom:26px;width:27px;height:27px;color:#f7f7f6;opacity:0;pointer-events:none}
+.hero .hplus::before,.hero .hplus::after{content:"";position:absolute;background:currentColor;border-radius:2px}
+.hero .hplus::before{left:0;right:0;top:50%;height:6px;transform:translateY(-50%);background:linear-gradient(90deg,currentColor 50%,var(--pg) 50%)}
+.hero .hplus::after{z-index:1}
+.hero .hplus::after{top:0;bottom:0;left:50%;width:6px;transform:translateX(-50%)}
+.hero .hplus.go{animation:hpGo 1.35s cubic-bezier(.3,1.4,.5,1) both}
+@keyframes hpGo{0%{opacity:0;transform:scale(0) rotate(-90deg)}28%{opacity:1;transform:scale(1.15) rotate(0)}40%{transform:scale(1)}72%{opacity:1;transform:scale(1) rotate(0)}100%{opacity:0;transform:scale(.3) rotate(90deg)}}
+@media (max-width:640px){.hero .hplus{width:19px;height:19px;bottom:76px}.hero .hplus::before{height:4px}.hero .hplus::after{width:4px}}
+/* + 높이 맞춤: 대문자 가운데(기준선 위 .35em)에 + 가운데를 맞춤 */
+.logo .plus{top:.05em}
+.intro .plus{animation:none;align-self:baseline;transform:translateY(.04em)}
+.intro .plus::before,.intro .plus::after{animation:none;background:currentColor}
+.intro .plus::before{background:linear-gradient(90deg,currentColor 50%,var(--pg) 50%)}
+.intro .plus i{display:none}
+/* 인트로: 처음엔 J 옆에 작은 +가 붙어 있다가, 글씨가 펼쳐지며 로고 크기로 */
+.intro .plus{animation:introPlus 4.1s cubic-bezier(.6,0,.25,1) forwards}
+@keyframes introPlus{
+  0%,18%{width:.24em;height:.24em;margin-left:-.02em;transform:translateY(-.23em)}
+  42%,100%{width:.59em;height:.59em;margin-left:.3em;transform:translateY(.02em)}}
+/* + 전체 초록 */
+.plus,.hero .hplus{color:var(--pg)}
+
+/* ---------- 오른쪽 아래 12겹 형상 ---------- */
+@property --g{syntax:'<number>';inherits:true;initial-value:4}
+.badge{position:fixed;z-index:55;right:26px;bottom:22px;width:96px;height:96px;display:block;--g:4;animation:stBreath 4.2s ease-in-out infinite}
+.badge svg{width:100%;height:100%;overflow:visible}
+.badge-ln{pointer-events:none;mix-blend-mode:difference}
+.badge-ln.hov{--g:7;animation:none}
+.badge .pl{fill:none;stroke:#fff;stroke-width:1.3;stroke-linejoin:round;transform:translateY(calc(var(--i) * var(--g) * -1px));transition:transform .2s}
+.badge .pl.gr{fill:none;stroke:var(--pg);stroke-width:2}
+.badge:hover{--g:7;animation:none}
+.badge.pop .pl.gr{animation:stPop .9s cubic-bezier(.3,1.5,.5,1)}
+@keyframes stBreath{0%,100%{--g:3.4}50%{--g:6.4}}
+@keyframes stPop{0%{translate:0 0}35%{translate:0 -10px}100%{translate:0 0}}
+.badge .blab{position:absolute;right:100%;top:50%;margin-right:8px;transform:translateY(-50%);white-space:nowrap;
+  font:500 12.5px/1 'Barlow Condensed',sans-serif;letter-spacing:.2em;color:#f7f7f6;background:rgba(20,20,20,.88);padding:7px 9px 6px 11px}
+.badge:hover .blab{background:#141414;color:var(--pg)}
+html.has-badge .hero .hplus{display:none}
+@media (min-width:901px){html.has-badge .hero .tabs,html.has-badge .hero .count{margin-bottom:96px}}
+@media (max-width:900px){.badge{right:12px;bottom:70px;width:64px;height:64px}.badge .blab{font-size:11px;padding:6px 7px 5px 9px;margin-right:4px}}
+
+/* ---------- + 커서 ---------- */
+html.pcur-on,html.pcur-on *{cursor:none!important}
+html.pcur-on input,html.pcur-on textarea,html.pcur-on select,html.pcur-on [contenteditable]{cursor:text!important}
+.pcur{position:fixed;left:0;top:0;z-index:9999;pointer-events:none;width:0;height:0;opacity:0;transition:opacity .2s}
+.pcur.vis{opacity:1}
+.pcur.text{opacity:0}
+.pcur i{position:absolute;left:-9px;top:-9px;width:18px;height:18px;color:var(--pg);transition:transform .25s cubic-bezier(.3,1.5,.5,1);filter:drop-shadow(0 0 1.5px rgba(0,0,0,.55))}
+.pcur i::before,.pcur i::after{content:"";position:absolute;background:currentColor;border-radius:1.5px}
+.pcur i::before{left:0;right:0;top:50%;height:28%;transform:translateY(-50%)}
+.pcur i::after{top:0;bottom:0;left:50%;width:28%;transform:translateX(-50%)}
+.pcur.link i{transform:rotate(90deg) scale(1.45)}
+.pcur b{position:absolute;left:-22px;top:-22px;width:44px;height:44px;border:2px solid var(--pg);border-radius:50%;opacity:0}
+.pcur.down i{animation:pcDown .35s ease}
+.pcur.down b,.pcur.tap b{animation:pcRing .6s ease-out}
+.pcur.tap{opacity:1}
+.pcur.tap i{animation:pcTap .7s ease forwards}
+@keyframes pcDown{40%{transform:scale(.7) rotate(45deg)}}
+@keyframes pcRing{0%{opacity:.9;transform:scale(.2)}100%{opacity:0;transform:scale(1.4)}}
+@keyframes pcTap{0%{opacity:1;transform:scale(.4)}35%{opacity:1;transform:scale(1.2) rotate(90deg)}100%{opacity:0;transform:scale(.8) rotate(90deg)}}
